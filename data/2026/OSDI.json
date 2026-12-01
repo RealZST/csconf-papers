@@ -7,7 +7,7 @@
     ],
     "paper_count": 136,
     "note": null,
-    "updated": "2026-11-01"
+    "updated": "2026-12-01"
   },
   "papers": [
     {
@@ -604,9 +604,9 @@
           "orcid": null
         },
         {
-          "name": "Yu Zhou",
+          "name": "Yu Zhou 0008",
           "display_name": "Yu Zhou",
-          "pid": "36/2728",
+          "pid": "36/2728-8",
           "orcid": null
         },
         {
@@ -712,9 +712,9 @@
           "orcid": null
         },
         {
-          "name": "Zhihao Jia",
+          "name": "Zhihao Jia 0001",
           "display_name": "Zhihao Jia",
-          "pid": "129/3026",
+          "pid": "129/3026-1",
           "orcid": null
         }
       ],
@@ -3194,9 +3194,9 @@
           "orcid": null
         },
         {
-          "name": "Pengcheng Zhang",
+          "name": "Pengcheng Zhang 0008",
           "display_name": "Pengcheng Zhang",
-          "pid": "84/6775",
+          "pid": "84/6775-8",
           "orcid": null
         },
         {
@@ -4216,9 +4216,9 @@
       "title": "ValScope: Value-Semantics-Aware Metamorphic Testing for Detecting Logical Bugs in DBMSs",
       "authors": [
         {
-          "name": "Li Lin",
+          "name": "Li Lin 0019",
           "display_name": "Li Lin",
-          "pid": "38/4000",
+          "pid": "38/4000-19",
           "orcid": null
         },
         {
@@ -4504,9 +4504,9 @@
           "orcid": null
         },
         {
-          "name": "Shixuan Sun",
+          "name": "Shixuan Sun 0001",
           "display_name": "Shixuan Sun",
-          "pid": "131/9481",
+          "pid": "131/9481-1",
           "orcid": null
         },
         {
@@ -9268,9 +9268,9 @@
           "orcid": null
         },
         {
-          "name": "Yongji Wu",
+          "name": "Yongji Wu 0001",
           "display_name": "Yongji Wu",
-          "pid": "179/3242",
+          "pid": "179/3242-1",
           "orcid": null
         },
         {

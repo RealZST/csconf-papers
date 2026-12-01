@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-01",
+  "generated": "2026-12-01",
   "paper_count": 3188,
   "files": [
     {
@@ -8,160 +8,160 @@
       "venue": "ASPLOS",
       "year": 2025,
       "paper_count": 179,
-      "updated": "2026-11-01",
-      "sha256": "4e16eeae7744f48617c3db584a27df7fd18b60291609c5fa681f4eca076e71a4"
+      "updated": "2026-12-01",
+      "sha256": "bf0909b244df9b87403b98a086382a48ae915445e2c855ec757801bee530ab56"
     },
     {
       "path": "data/2025/ATC.json",
       "venue": "ATC",
       "year": 2025,
       "paper_count": 100,
-      "updated": "2026-11-01",
-      "sha256": "de713f0f5755a7e15b09363a0699c82ed71a0fd8facd54dec1b110d33e9e7ced"
+      "updated": "2026-12-01",
+      "sha256": "937d55b56e8108a4bd4418e0bbda7737a820f8706661900c3b2d1edf65a17ccc"
     },
     {
       "path": "data/2025/EuroSys.json",
       "venue": "EuroSys",
       "year": 2025,
       "paper_count": 85,
-      "updated": "2026-11-01",
-      "sha256": "f6798ef5e9aa7d1f48db069e4383b83ddbceb2cdf2ede506373795f28ca21a5e"
+      "updated": "2026-12-01",
+      "sha256": "ab8f3985266e4ac8e23e1fae1ebbe3b8e1ab6ec67ef5c17ee823bbfaf16dbd75"
     },
     {
       "path": "data/2025/MLSys.json",
       "venue": "MLSys",
       "year": 2025,
       "paper_count": 61,
-      "updated": "2026-11-01",
-      "sha256": "176f64d827c871bb0cad9c425bb87901ade40e580db5dbe53f1e270e51c8e30f"
+      "updated": "2026-12-01",
+      "sha256": "c61996ea9b8c5be80f0603a024b9cdf9d3571374f5fcf3d344eab18be6e29a71"
     },
     {
       "path": "data/2025/MobiCom.json",
       "venue": "MobiCom",
       "year": 2025,
       "paper_count": 77,
-      "updated": "2026-11-01",
-      "sha256": "22f83e6b20af6201ad28c4509dfc3c162452183bc9e88e1cb8b34f21e4a320f7"
+      "updated": "2026-12-01",
+      "sha256": "27228cc37c9285e886b8fbf6024fe8150b96e7abbf8a6e718d5e685c67818d6e"
     },
     {
       "path": "data/2025/NSDI.json",
       "venue": "NSDI",
       "year": 2025,
       "paper_count": 83,
-      "updated": "2026-11-01",
-      "sha256": "9be7e184f3d5865efddd2aba6184c77795df5fb453cab8a0a917c683d5405ce7"
+      "updated": "2026-12-01",
+      "sha256": "97be4a8824ba6986a9f311f8330c80bf14c3a75e9d89005624f0e55fe28d5eaf"
     },
     {
       "path": "data/2025/OSDI.json",
       "venue": "OSDI",
       "year": 2025,
       "paper_count": 53,
-      "updated": "2026-11-01",
-      "sha256": "9e168a72ad0be2b5a91c4a8634b6540efeb0380cac465de42ccb0162d227bc0e"
+      "updated": "2026-12-01",
+      "sha256": "9e765faa42d76ca9602c0d0a5f668db3c5441270dbbd8bea429bbe0e538551a4"
     },
     {
       "path": "data/2025/SIGCOMM.json",
       "venue": "SIGCOMM",
       "year": 2025,
       "paper_count": 88,
-      "updated": "2026-11-01",
-      "sha256": "b8519685feafd6c3607c22cab948d09ae46cacc85b087ef67d447651a6772911"
+      "updated": "2026-12-01",
+      "sha256": "4212dc5b917534bbf44cf20308278ca6ba8045daf974e9013eeab98f8788572f"
     },
     {
       "path": "data/2025/SIGMOD.json",
       "venue": "SIGMOD",
       "year": 2025,
       "paper_count": 251,
-      "updated": "2026-11-01",
-      "sha256": "8f6fd48dc11144d8ac9d7b9fb08b78826e71b51599b281f5039a7213f5ee8af4"
+      "updated": "2026-12-01",
+      "sha256": "34ee6529a0e95b2cc82bb46df40d0a1f21b6071ef0e0de0df3041870ecad67f1"
     },
     {
       "path": "data/2025/SOSP.json",
       "venue": "SOSP",
       "year": 2025,
       "paper_count": 66,
-      "updated": "2026-11-01",
-      "sha256": "403c2fe13df4f8aa508bb0776b5b1e1396534bd09dd8d7d9fddc7c0c06ff5646"
+      "updated": "2026-12-01",
+      "sha256": "c6f24b1f03a9c57b728de1c817a7bdaf3fcb5c866eaa10f47c026844af369f01"
     },
     {
       "path": "data/2025/VLDB.json",
       "venue": "VLDB",
       "year": 2025,
       "paper_count": 483,
-      "updated": "2026-11-01",
-      "sha256": "2222a369768636fdd22aa72e4a9b8307f3f77dbac292c4315d3947b62349a77a"
+      "updated": "2026-12-01",
+      "sha256": "e8756cae081d00ef236c021fff627850e53509eaa5178d6567c92f05e87357ea"
     },
     {
       "path": "data/2026/ASPLOS.json",
       "venue": "ASPLOS",
       "year": 2026,
       "paper_count": 155,
-      "updated": "2026-11-01",
-      "sha256": "a7ad80019743c4c2d65346f9061c430459d10c32564b7c69bb40ea1dd4b7f8d3"
+      "updated": "2026-12-01",
+      "sha256": "619af57fa20cf82a69b87e800fc3444f8b31c562af100bd8157dc61d96e708c5"
     },
     {
       "path": "data/2026/EuroSys.json",
       "venue": "EuroSys",
       "year": 2026,
       "paper_count": 138,
-      "updated": "2026-11-01",
-      "sha256": "ed535ef1fa0a963c7518695698a134c457c60060f118ba5068a19ff995124b90"
+      "updated": "2026-12-01",
+      "sha256": "f4064f81f5a082f10fe52306f5915e38beaa0e0b58ccff504cf293343983f75e"
     },
     {
       "path": "data/2026/MLSys.json",
       "venue": "MLSys",
       "year": 2026,
       "paper_count": 135,
-      "updated": "2026-11-01",
-      "sha256": "1afbd618371f80b3c8ea4c00c8aab82a3aba696a2a644fde692c5b4a33a69c9d"
+      "updated": "2026-12-01",
+      "sha256": "b34df2a61f0c45c4620ce809e1518bea23ca2e102c5b32c6c3141ad1eadd3b1d"
     },
     {
       "path": "data/2026/MobiCom.json",
       "venue": "MobiCom",
       "year": 2026,
       "paper_count": 87,
-      "updated": "2026-11-01",
-      "sha256": "974ee7c735c7a1421c6aad4633aa5bedc00ba9763ec93e37b6f1a3dd681e741e"
+      "updated": "2026-12-01",
+      "sha256": "667f5fd0c5c6fd1acd477409efb4c8e46aa6ae0a912173c0187f1dea9a6298f6"
     },
     {
       "path": "data/2026/NSDI.json",
       "venue": "NSDI",
       "year": 2026,
       "paper_count": 150,
-      "updated": "2026-11-01",
-      "sha256": "f975a1557be0ad00985216f67340cab784a30167369782daca865e73a3250337"
+      "updated": "2026-12-01",
+      "sha256": "4c688252cb28213fa3673fbdcf91483aef1bead54045440ac360a6d209ab0ffd"
     },
     {
       "path": "data/2026/OSDI.json",
       "venue": "OSDI",
       "year": 2026,
       "paper_count": 136,
-      "updated": "2026-11-01",
-      "sha256": "7074646da123f984a9ce6f89dc55a526eb3753f635868a0a03dccd700fb93883"
+      "updated": "2026-12-01",
+      "sha256": "436a82c739191b3553990948155f75f5653d9ea909c4904159ef88ae91266d7e"
     },
     {
       "path": "data/2026/SIGMOD.json",
       "venue": "SIGMOD",
       "year": 2026,
       "paper_count": 354,
-      "updated": "2026-11-01",
-      "sha256": "7fbc1350a46de0a7a022c0c0fa3ee3340cca179d22351262981a24df04b0bd66"
+      "updated": "2026-12-01",
+      "sha256": "29750ac6d5704cf40b553af3b890ea344f9bff23113acb8c83617e275f5c17ed"
     },
     {
       "path": "data/2026/SOSP.json",
       "venue": "SOSP",
       "year": 2026,
       "paper_count": 62,
-      "updated": "2026-11-01",
-      "sha256": "1bb923f286c05ce694a5dc5bc730e3cf110f3f72d2ebe8ee241727efa02a9e66"
+      "updated": "2026-12-01",
+      "sha256": "4d1533fa361da9392dd87423a3359645f0efe83cfaf7fb3aadc629a7b4648b46"
     },
     {
       "path": "data/2026/VLDB.json",
       "venue": "VLDB",
       "year": 2026,
       "paper_count": 445,
-      "updated": "2026-11-01",
-      "sha256": "98775a6adc1219a5660df960e149803c82cc9850b4357faeab40c643ffeb588f"
+      "updated": "2026-12-01",
+      "sha256": "b3dfba1483bdbe0ba81ee4394e1d561a5b28a989a6411791af3579eae0e5a608"
     }
   ]
 }

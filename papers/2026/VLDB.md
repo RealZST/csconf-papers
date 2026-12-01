@@ -1,6 +1,6 @@
 # VLDB 2026
 
-445 papers · updated 2026-11-01
+445 papers · updated 2026-12-01
 
 > This file is all of PVLDB vol 19. The VLDB 2026 research track is really the papers accepted before this volume's cutoff plus rollovers from the previous volume, a distinction DBLP metadata does not record.
 

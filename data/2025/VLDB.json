@@ -7,7 +7,7 @@
     ],
     "paper_count": 483,
     "note": "This file is all of PVLDB vol 18. The VLDB 2025 research track is really the papers accepted before this volume's cutoff plus rollovers from the previous volume, a distinction DBLP metadata does not record.",
-    "updated": "2026-11-01"
+    "updated": "2026-12-01"
   },
   "papers": [
     {
@@ -508,9 +508,9 @@
           "orcid": null
         },
         {
-          "name": "Chaoyi Chen",
+          "name": "Chaoyi Chen 0003",
           "display_name": "Chaoyi Chen",
-          "pid": "198/9084",
+          "pid": "198/9084-3",
           "orcid": null
         },
         {
@@ -1625,7 +1625,7 @@
           "name": "Quanqing Xu",
           "display_name": "Quanqing Xu",
           "pid": "29/4131",
-          "orcid": null
+          "orcid": "0000-0001-8989-9662"
         },
         {
           "name": "Chuanhui Yang",
@@ -1857,7 +1857,7 @@
           "name": "Jiajun Li",
           "display_name": "Jiajun Li",
           "pid": "86/8514",
-          "orcid": null
+          "orcid": "0009-0001-2701-6980"
         },
         {
           "name": "Yuhao Deng",
@@ -5008,9 +5008,9 @@
           "orcid": null
         },
         {
-          "name": "Chaoyi Chen",
+          "name": "Chaoyi Chen 0003",
           "display_name": "Chaoyi Chen",
-          "pid": "198/9084",
+          "pid": "198/9084-3",
           "orcid": null
         },
         {
@@ -5949,7 +5949,7 @@
           "name": "Zengyang Gong",
           "display_name": "Zengyang Gong",
           "pid": "266/6203",
-          "orcid": null
+          "orcid": "0000-0002-2646-2524"
         },
         {
           "name": "Yuxiang Zeng",
@@ -6844,7 +6844,7 @@
           "orcid": null
         },
         {
-          "name": "Andrew Lamb",
+          "name": "Andrew Lamb 0001",
           "display_name": "Andrew Lamb",
           "pid": "117/6048",
           "orcid": null
@@ -6900,9 +6900,9 @@
           "orcid": null
         },
         {
-          "name": "Shixuan Sun",
+          "name": "Shixuan Sun 0001",
           "display_name": "Shixuan Sun",
-          "pid": "131/9481",
+          "pid": "131/9481-1",
           "orcid": null
         },
         {
@@ -10958,9 +10958,9 @@
           "orcid": "0000-0002-8394-1695"
         },
         {
-          "name": "Pengcheng Zhang",
+          "name": "Pengcheng Zhang 0022",
           "display_name": "Pengcheng Zhang",
-          "pid": "84/6775",
+          "pid": "84/6775-22",
           "orcid": null
         },
         {
@@ -11633,7 +11633,7 @@
           "name": "Hong Lin",
           "display_name": "Hong Lin",
           "pid": "10/2774",
-          "orcid": null
+          "orcid": "0000-0002-6699-0209"
         },
         {
           "name": "Shixin Wan",
@@ -11798,9 +11798,9 @@
           "orcid": null
         },
         {
-          "name": "Dai Shi",
+          "name": "Dai Shi 0001",
           "display_name": "Dai Shi",
-          "pid": "96/8513",
+          "pid": "96/8513-1",
           "orcid": null
         },
         {
@@ -12714,9 +12714,9 @@
           "orcid": null
         },
         {
-          "name": "Yongxin Zhao",
+          "name": "Yongxin Zhao 0003",
           "display_name": "Yongxin Zhao",
-          "pid": "77/6283",
+          "pid": "77/6283-3",
           "orcid": "0000-0002-9561-7403"
         },
         {
@@ -14379,7 +14379,7 @@
           "name": "Oscar Romero 0001",
           "display_name": "Oscar Romero",
           "pid": "r/OscarRomero",
-          "orcid": null
+          "orcid": "0000-0001-6350-8328"
         },
         {
           "name": "Anna Queralt",
@@ -14505,7 +14505,7 @@
           "name": "Ruiyao Ma",
           "display_name": "Ruiyao Ma",
           "pid": "374/6411",
-          "orcid": null
+          "orcid": "0009-0004-8558-3619"
         },
         {
           "name": "Yifan Zhu 0002",
@@ -15017,7 +15017,7 @@
           "name": "Quanqing Xu",
           "display_name": "Quanqing Xu",
           "pid": "29/4131",
-          "orcid": null
+          "orcid": "0000-0001-8989-9662"
         },
         {
           "name": "Chuanhui Yang",
@@ -16495,7 +16495,7 @@
           "name": "Ramón Rico",
           "display_name": "Ramón Rico",
           "pid": "19/1940",
-          "orcid": null
+          "orcid": "0009-0005-6587-394X"
         },
         {
           "name": "Arno Siebes",
@@ -16575,7 +16575,7 @@
           "name": "Paul R. Willems",
           "display_name": "Paul R. Willems",
           "pid": "58/9308",
-          "orcid": null
+          "orcid": "0009-0007-4619-687X"
         }
       ],
       "venue": "VLDB",
@@ -17379,7 +17379,7 @@
           "name": "Kelly Jiang",
           "display_name": "Kelly Jiang",
           "pid": "350/2535",
-          "orcid": null
+          "orcid": "0009-0001-1737-3669"
         },
         {
           "name": "Nicolas Hammer",
@@ -19542,9 +19542,9 @@
       "title": "Searching and Detecting Structurally Similar Communities in Large Heterogeneous Information Networks",
       "authors": [
         {
-          "name": "Shu Wang",
+          "name": "Shu Wang 0009",
           "display_name": "Shu Wang",
-          "pid": "32/5536",
+          "pid": "32/5536-9",
           "orcid": null
         },
         {
@@ -19645,7 +19645,7 @@
           "name": "Johes Bater",
           "display_name": "Johes Bater",
           "pid": "182/2406",
-          "orcid": null
+          "orcid": "0000-0001-7384-1183"
         },
         {
           "name": "Yukui Luo",
@@ -23194,9 +23194,9 @@
       "title": "Seer: Accelerating Blockchain Transaction Execution by Fine-Grained Branch Prediction",
       "authors": [
         {
-          "name": "Shijie Zhang",
+          "name": "Shijie Zhang 0001",
           "display_name": "Shijie Zhang",
-          "pid": "27/4070",
+          "pid": "27/4070-1",
           "orcid": null
         },
         {
@@ -23630,9 +23630,9 @@
           "orcid": null
         },
         {
-          "name": "Yifan Yang",
+          "name": "Yifan Yang 0011",
           "display_name": "Yifan Yang",
-          "pid": "83/89",
+          "pid": "83/89-11",
           "orcid": null
         },
         {
@@ -24984,9 +24984,9 @@
           "orcid": null
         },
         {
-          "name": "Shu Wang",
+          "name": "Shu Wang 0009",
           "display_name": "Shu Wang",
-          "pid": "32/5536",
+          "pid": "32/5536-9",
           "orcid": null
         },
         {

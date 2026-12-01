@@ -7,7 +7,7 @@
     ],
     "paper_count": 445,
     "note": "This file is all of PVLDB vol 19. The VLDB 2026 research track is really the papers accepted before this volume's cutoff plus rollovers from the previous volume, a distinction DBLP metadata does not record.",
-    "updated": "2026-11-01"
+    "updated": "2026-12-01"
   },
   "papers": [
     {
@@ -2800,9 +2800,9 @@
           "orcid": null
         },
         {
-          "name": "Shixuan Sun",
+          "name": "Shixuan Sun 0001",
           "display_name": "Shixuan Sun",
-          "pid": "131/9481",
+          "pid": "131/9481-1",
           "orcid": null
         },
         {
@@ -4302,21 +4302,21 @@
       "title": "Storage-Centric Relation Design via High-Quality Approximate Functional Dependencies",
       "authors": [
         {
-          "name": "Rui Ding",
+          "name": "Rui Ding 0003",
           "display_name": "Rui Ding",
-          "pid": "55/5564",
+          "pid": "55/5564-3",
           "orcid": null
         },
         {
-          "name": "Xiaochun Yang",
+          "name": "Xiaochun Yang 0001",
           "display_name": "Xiaochun Yang",
-          "pid": "86/2859",
+          "pid": "86/2859-1",
           "orcid": null
         },
         {
-          "name": "Bin Wang",
+          "name": "Bin Wang 0015",
           "display_name": "Bin Wang",
-          "pid": "13/1898",
+          "pid": "13/1898-15",
           "orcid": null
         },
         {
@@ -4784,9 +4784,9 @@
           "orcid": null
         },
         {
-          "name": "Thomas Neumann",
+          "name": "Thomas Neumann 0001",
           "display_name": "Thomas Neumann",
-          "pid": "445/1755",
+          "pid": "n/ThomasNeumann",
           "orcid": null
         }
       ],
@@ -5146,9 +5146,9 @@
           "orcid": null
         },
         {
-          "name": "Hanqi Guo",
+          "name": "Hanqi Guo 0001",
           "display_name": "Hanqi Guo",
-          "pid": "445/1232",
+          "pid": "78/8756",
           "orcid": null
         },
         {
@@ -7296,9 +7296,9 @@
           "orcid": null
         },
         {
-          "name": "Wenqi Pei",
+          "name": "Wenqi Pei 0001",
           "display_name": "Wenqi Pei",
-          "pid": "219/7854",
+          "pid": "219/7854-1",
           "orcid": null
         },
         {
@@ -8616,10 +8616,10 @@
       "title": "Unified Static-Dynamic Pruning for Efficient LLM Inference",
       "authors": [
         {
-          "name": "Jinhyeok Kim",
+          "name": "Jinhyeok Kim 0001",
           "display_name": "Jinhyeok Kim",
-          "pid": "165/5019",
-          "orcid": null
+          "pid": "165/5019-1",
+          "orcid": "0009-0004-1611-2848"
         },
         {
           "name": "Yejoon Lee",
@@ -9832,9 +9832,9 @@
           "orcid": null
         },
         {
-          "name": "Thomas Neumann",
+          "name": "Thomas Neumann 0001",
           "display_name": "Thomas Neumann",
-          "pid": "445/1755",
+          "pid": "n/ThomasNeumann",
           "orcid": null
         }
       ],
@@ -15512,9 +15512,9 @@
       "title": "SpatialSQL: A Multi-Agent System for Interactive and Observable Spatial Text-to-SQL",
       "authors": [
         {
-          "name": "Yang Song",
+          "name": "Yang Song 0043",
           "display_name": "Yang Song",
-          "pid": "24/4470",
+          "pid": "24/4470-43",
           "orcid": null
         },
         {
@@ -15904,9 +15904,9 @@
           "orcid": null
         },
         {
-          "name": "Haibo Hu",
+          "name": "Haibo Hu 0001",
           "display_name": "Haibo Hu",
-          "pid": "90/5236",
+          "pid": "90/5236-1",
           "orcid": null
         }
       ],
@@ -17152,9 +17152,9 @@
       "title": "BookRAG: A Hierarchical Structure-aware Index-based Approach for Retrieval-Augmented Generation on Complex Documents",
       "authors": [
         {
-          "name": "Shu Wang",
+          "name": "Shu Wang 0009",
           "display_name": "Shu Wang",
-          "pid": "32/5536",
+          "pid": "32/5536-9",
           "orcid": null
         },
         {
@@ -18496,9 +18496,9 @@
           "orcid": null
         },
         {
-          "name": "Pengcheng Zhang",
+          "name": "Pengcheng Zhang 0022",
           "display_name": "Pengcheng Zhang",
-          "pid": "84/6775",
+          "pid": "84/6775-22",
           "orcid": null
         },
         {
@@ -21330,15 +21330,15 @@
           "orcid": null
         },
         {
-          "name": "Shijing Hu",
+          "name": "Shijing Hu 0001",
           "display_name": "Shijing Hu",
-          "pid": "444/7037",
+          "pid": "321/8871-1",
           "orcid": null
         },
         {
-          "name": "Zhihui Lu",
+          "name": "Zhihui Lu 0002",
           "display_name": "Zhihui Lu",
-          "pid": "445/8960",
+          "pid": "51/4748",
           "orcid": null
         }
       ],
@@ -22602,9 +22602,9 @@
           "orcid": null
         },
         {
-          "name": "Xuhao Chen",
+          "name": "Xuhao Chen 0001",
           "display_name": "Xuhao Chen",
-          "pid": "443/9097",
+          "pid": "16/11211-1",
           "orcid": null
         }
       ],

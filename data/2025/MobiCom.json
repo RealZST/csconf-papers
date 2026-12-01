@@ -7,7 +7,7 @@
     ],
     "paper_count": 77,
     "note": null,
-    "updated": "2026-11-01"
+    "updated": "2026-12-01"
   },
   "papers": [
     {
@@ -2606,9 +2606,9 @@
       "title": "VI-Planning: Infrastructure-Assisted Real-Time Planning Optimization for Autonomous Driving",
       "authors": [
         {
-          "name": "Yang Lu",
+          "name": "Yang Lu 0042",
           "display_name": "Yang Lu",
-          "pid": "16/6317",
+          "pid": "16/6317-42",
           "orcid": "0009-0001-2610-5156"
         },
         {
@@ -3668,9 +3668,9 @@
       "title": "EasySpiro: Assessing Lung Function via Arbitrary Exhalations on Commodity Earphones",
       "authors": [
         {
-          "name": "Chi Xu",
+          "name": "Chi Xu 0010",
           "display_name": "Chi Xu",
-          "pid": "34/117",
+          "pid": "34/117-10",
           "orcid": "0009-0000-7036-7148"
         },
         {

@@ -1,6 +1,6 @@
 # MobiCom 2026
 
-87 papers · updated 2026-11-01
+87 papers · updated 2026-12-01
 
 - ["Take Me Home, Wi-Fi Drone": A Drone-based Wireless System for Wilderness Search and Rescue](https://arxiv.org/abs/2604.09115) · arxiv.org · [PDF](https://arxiv.org/pdf/2604.09115)
   Weiying Hou, Luca Jiang-Tao Yu, Chenshu Wu
@@ -8,7 +8,7 @@
   Majd Khalaf, Mathew Garcia, Mayank Chadha, Mallesham Dasari
 - [A Scalable Full-Stack System for High-Precision Industrial Vibration Monitoring](https://scholar.google.com/scholar?q=A%20Scalable%20Full-Stack%20System%20for%20High-Precision%20Industrial%20Vibration%20Monitoring) · scholar.google.com
   Lingang Li, Shihan Zhao, Shen Wang, Lei Yang
-- [A3TP: Automated, Accurate, and Adaptive UAV Task Planning for Large-Scale Power Transmission Networks Inspection](https://scholar.google.com/scholar?q=A3TP%3A%20Automated%2C%20Accurate%2C%20and%20Adaptive%20UAV%20Task%20Planning%20for%20Large-Scale%20Power%20Transmission%20Networks%20Inspection) · scholar.google.com
+- [A3TP: Automated, Accurate, and Adaptive UAV Task Planning for Large-Scale Power Transmission Networks Inspection](https://doi.org/10.1145/3795866.3796694) · doi.org
   Qiyong Fu, Feng Lyu, Mingliu Liu, Hao Wu, Jieyu Zhou, Lijuan He, Fan Wu, Jinli Sun, Manjia Liu
 - [ActiveSight: Enabling Continuous Wearable Perception through Algorithm-Hardware Co-Designed Multimodal Semantic Gating](https://scholar.google.com/scholar?q=ActiveSight%3A%20Enabling%20Continuous%20Wearable%20Perception%20through%20Algorithm-Hardware%20Co-Designed%20Multimodal%20Semantic%20Gating) · scholar.google.com
   Zhihao Ren, Xiaoyu Fang, Sohom Sen, Tao Han, Nirwan Ansari
@@ -18,7 +18,7 @@
   Huixin Dong, Lingyun Jin, Renyi Zhi, Zhenkai Peng, Qian Zhang, Wei Wang
 - [AppFlow: Memory Scheduling for Cold Launch of Large Apps on Mobile and Vehicle Systems](https://arxiv.org/abs/2603.17259) · arxiv.org · [PDF](https://arxiv.org/pdf/2603.17259)
   Xiaochen Li, Sicong Liu, Bin Guo, Yu Ouyang, Fengmin Wu, Yuan Xu, Zhiwen Yu
-- [ATM-SLAM: Adaptive Temporal Memory Visual SLAM in Severe Rainy Conditions](https://scholar.google.com/scholar?q=ATM-SLAM%3A%20Adaptive%20Temporal%20Memory%20Visual%20SLAM%20in%20Severe%20Rainy%20Conditions) · scholar.google.com
+- [ATM-SLAM: Adaptive Temporal Memory Visual SLAM in Severe Rainy Conditions](https://doi.org/10.1145/3795866.3796699) · doi.org
   Baodong Chen, Wei Wang, Lang Wei, Zijian Wan, Chiyu Zhou, Ting Zhu
 - [Attacking mmWave Imaging Using Metasurfaces Based on Intensity and Time-of-Flight Manipulation](https://scholar.google.com/scholar?q=Attacking%20mmWave%20Imaging%20Using%20Metasurfaces%20Based%20on%20Intensity%20and%20Time-of-Flight%20Manipulation) · scholar.google.com
   Shuning Wang, Hao Pan, Yongjian Fu, Xinyi Li, Linghui Zhong, Yaxiong Xie, Ke Sun, Guangtao Xue, Yaoxue Zhang, Ju Ren
@@ -26,7 +26,7 @@
   Songming Jia, Yan Lu, Bin Liu, Xiang Zhang, Peng Zhao, Xinmeng Tang, Yelin Wei, Jinyang Huang, Huan Yan, Zhi Liu
 - [CellSecInspector: Safeguarding Cellular Networks via Automated Security Analysis on Specifications](https://arxiv.org/abs/2512.24682) · arxiv.org · [PDF](https://arxiv.org/pdf/2512.24682)
   Ke Xie, Xingyi Zhao, Min-Yue Chen, Yu-An Chen, Yiwen Hu, Munshi Saifuzzaman, Wen Li, Shuhan Yuan, Guan-Hua Tu, Tian Xie
-- [Cellulars Go Underground: Practical Obstacles and Effective Mitigation](https://scholar.google.com/scholar?q=Cellulars%20Go%20Underground%3A%20Practical%20Obstacles%20and%20Effective%20Mitigation) · scholar.google.com
+- [Cellulars Go Underground: Practical Obstacles and Effective Mitigation](https://doi.org/10.1145/3795866.3796696) · doi.org
   Hongyi Wang, Jiaxing Qiu, Zhenhua Li, Liangyi Gong, Feng Qian, Yang Li, Jiakun Du, Zichen Zhang, Jiawei Zhen, Yunhao Liu, Daliang Sun, Xiang Li, Yumeng Liang, Jie Wu
 - [CFMoE: Cache-Friendly Mixture of Experts Model Serving System on Edge Devices](https://scholar.google.com/scholar?q=CFMoE%3A%20Cache-Friendly%20Mixture%20of%20Experts%20Model%20Serving%20System%20on%20Edge%20Devices) · scholar.google.com
   Haoyu Zhang, Hongyi Wang, Jianwei Zheng, Yu Li, Tianyang Jiang, Zhenhua Li, Ning Jia
@@ -46,7 +46,7 @@
   Jialuo Du, Jingkai Lin, Zhichao Cao
 - [Designing, Deployment and Field Testing of C2Stack for Networked Intelligent Software-Defined UAVs](https://arxiv.org/abs/2608.28854) · arxiv.org · [PDF](https://arxiv.org/pdf/2608.28854)
   Maxwell McManus, Josh, Zhang, Sidharth Santhinivas, Yuqing Cui, Prem Sagar Pattanshetty Vasanth Kumar, Chenzhi Zhao, Nicholas Mastronarde, George Sklivanitis, Dimitris A. Pados, Elizabeth S. Bentley, Zhangyu Guan
-- [Detecting Liquid Food Adulteration with Mobile Hyperspectral Analysis based on RGB Camera](https://scholar.google.com/scholar?q=Detecting%20Liquid%20Food%20Adulteration%20with%20Mobile%20Hyperspectral%20Analysis%20based%20on%20RGB%20Camera) · scholar.google.com
+- [Detecting Liquid Food Adulteration with Mobile Hyperspectral Analysis based on RGB Camera](https://doi.org/10.1145/3795866.3796676) · doi.org
   Zimo Liao, Qianyi Huang, Lei Yang
 - [Direct-to-Cell Satellite Radio Signal Traceback at Scale](https://scholar.google.com/scholar?q=Direct-to-Cell%20Satellite%20Radio%20Signal%20Traceback%20at%20Scale) · scholar.google.com
   Jingyi Lan, Yuanjie Li, Shihao Yang, Li Ouyang, Yimei Chen, Wei Liu, Yekai Dong, Bowen Sun, Hewu Li, Qian Wu, Zeqi Lai, Jun Liu
@@ -84,7 +84,7 @@
   Yizhe Zhao, Yongjian Fu, Zihao Feng, Hao Pan, Yongheng Deng, Yaoxue Zhang, Ju Ren
 - [Mechanically Programmable Reflective Metasurfaces: A General Low‑Cost Paradigm for High‑Frequency Wavefront Control](https://scholar.google.com/scholar?q=Mechanically%20Programmable%20Reflective%20Metasurfaces%3A%20A%20General%20Low%E2%80%91Cost%20Paradigm%20for%20High%E2%80%91Frequency%20Wavefront%20Control) · scholar.google.com
   Yezhou Wang, Xijun Zhang, Hao Pan, Yongjian Fu, Yimin Zhao, Linghe Kong, Guangtao Xue
-- [MetaScatter: Enabling High-Order Underwater Backscatter via Piezoelectric Metasurface](https://scholar.google.com/scholar?q=MetaScatter%3A%20Enabling%20High-Order%20Underwater%20Backscatter%20via%20Piezoelectric%20Metasurface) · scholar.google.com
+- [MetaScatter: Enabling High-Order Underwater Backscatter via Piezoelectric Metasurface](https://doi.org/10.1145/3795866.3796677) · doi.org
   Juan He, Jie Xiong, Wenhao Liu, Xuan Wang, Xiaoyan Wang, Na Chen, Chen Liu, Chunlong Fei, Chao Feng, Xiaojiang Chen
 - [MetaVenom: Field Programmable Fully Passive Metasurfaces](https://scholar.google.com/scholar?q=MetaVenom%3A%20Field%20Programmable%20Fully%20Passive%20Metasurfaces) · scholar.google.com
   Baicheng Chen, Justin Chen, Wuqiong Zhao, Kai Zheng, Xinyu Zhang
@@ -106,11 +106,11 @@
   Zilin Ye, Qianyi HUANG, Zhicheng LUO, Xu Chen, Qian Zhang
 - [NPUGen: NPU as KV Generator for Stable Long-Context Mobile LLM Inference](https://scholar.google.com/scholar?q=NPUGen%3A%20NPU%20as%20KV%20Generator%20for%20Stable%20Long-Context%20Mobile%20LLM%20Inference) · scholar.google.com
   Kun Wang, Jiani Cao, Zhenjiang Li
-- [OrbWeaver : A Geometric Optics-Based RIS for Omnidirectional 3D Beam Steering](https://scholar.google.com/scholar?q=OrbWeaver%20%3A%20A%20Geometric%20Optics-Based%20RIS%20for%20Omnidirectional%203D%20Beam%20Steering) · scholar.google.com
+- [OrbWeaver : A Geometric Optics-Based RIS for Omnidirectional 3D Beam Steering](https://doi.org/10.1145/3795866.3796688) · doi.org
   Xuan Wang, Liyao Li, Runchuan Liu, Jiameng Bai, Chao Feng, Yuhui Ren, Xiaojiang Chen, Yaxiong Xie
-- [ORNet: OFDMA-Enabled mmWave Radar ISAC Networks](https://scholar.google.com/scholar?q=ORNet%3A%20OFDMA-Enabled%20mmWave%20Radar%20ISAC%20Networks) · scholar.google.com
+- [ORNet: OFDMA-Enabled mmWave Radar ISAC Networks](https://doi.org/10.1145/3795866.3796687) · doi.org
   Zeming Yang, Linling Zhong, Wenhui Li, Yibin Deng, Jiazhen Lei, Fengyuan Zhu, Bingbing Wang, Haiming Jin, Xiaohua Tian
-- [PassiveOFDM: Flexible OFDM Backscatter with Commercial Compatibility](https://scholar.google.com/scholar?q=PassiveOFDM%3A%20Flexible%20OFDM%20Backscatter%20with%20Commercial%20Compatibility) · scholar.google.com
+- [PassiveOFDM: Flexible OFDM Backscatter with Commercial Compatibility](https://doi.org/10.1145/3795866.3796692) · doi.org
   Caihui Du, Jihong Yu, Rongrong Zhang, Haipeng Yao
 - [PathClean: Breaking the Multipath Barrier for High-Fidelity mmWave Human Point Clouds](https://scholar.google.com/scholar?q=PathClean%3A%20Breaking%20the%20Multipath%20Barrier%20for%20High-Fidelity%20mmWave%20Human%20Point%20Clouds) · scholar.google.com
   Duo Zhang, Zhehui Yin, Xusheng Zhang, Hongliu Yang, Junzhe Wang, Zhaoxin Chang, Fusang Zhang, Daqing Zhang
@@ -128,7 +128,7 @@
   Adel Heidari, Jeeva Keshav Sattianarayanin, Rohith Reddy Vennam, Aaron Tartz, Agrim Gupta, Kishore Rajendran, Raviteja Devara, Lakshman Bhaskaran, Dinesh Bharadia, Radha Krishna Ganti
 - [RF-LEGO: Modularized Signal Processing-Deep Learning Co-Design for RF Sensing via Deep Unrolling](https://arxiv.org/abs/2604.10183) · arxiv.org · [PDF](https://arxiv.org/pdf/2604.10183)
   Luca Jiang-Tao Yu, Chenshu Wu
-- [RF-Tactrix: Fingerprint-Inspired Battery-Free, Wireless Force Sensing And Localization on 2D Surfaces](https://scholar.google.com/scholar?q=RF-Tactrix%3A%20Fingerprint-Inspired%20Battery-Free%2C%20Wireless%20Force%20Sensing%20And%20Localization%20on%202D%20Surfaces) · scholar.google.com
+- [RF-Tactrix: Fingerprint-Inspired Battery-Free, Wireless Force Sensing And Localization on 2D Surfaces](https://doi.org/10.1145/3795866.3796698) · doi.org
   Yuzheng Dong, Yan Liang, Xuan Li, Xiaojiang Chen, Ju Wang
 - [RollingPol: Single-Shot Polarization Imaging for Underwater Sensing](https://scholar.google.com/scholar?q=RollingPol%3A%20Single-Shot%20Polarization%20Imaging%20for%20Underwater%20Sensing) · scholar.google.com
   Ziang Ren, Simrin Ponamgi, Mingjing Yi, Xia Zhou, Changxi Zheng
@@ -138,13 +138,13 @@
   Farzad Mehri, Dara Ron, Nishanth Sastry, Satyaki Roy, Vijay K Shah
 - [Sparsity-Aware Scheduling for Efficient MoE-Based LLM Serving on Edge Servers](https://scholar.google.com/scholar?q=Sparsity-Aware%20Scheduling%20for%20Efficient%20MoE-Based%20LLM%20Serving%20on%20Edge%20Servers) · scholar.google.com
   Yan Zhuang, Chen Gong, Zhenzhe Zheng, Jiale Lei, Xiaoyao Huang, Jie Wu, Fan Wu, Guihai Chen
-- [Spatially Selective Radar Backscatter Communication](https://scholar.google.com/scholar?q=Spatially%20Selective%20Radar%20Backscatter%20Communication) · scholar.google.com
+- [Spatially Selective Radar Backscatter Communication](https://doi.org/10.1145/3795866.3796675) · doi.org
   Rong Ding, Haiming Jin, Ruoyan Wang, Zijie Chen, Guiyun Fan, Feng Shen, Lu Su, Xiaohua Tian, Linghe Kong, Guihai Chen
 - [SpatialMind: Spatially Aware On-Device Embodied AI via Viewpoint Integration​](https://scholar.google.com/scholar?q=SpatialMind%3A%20Spatially%20Aware%20On-Device%20Embodied%20AI%20via%20Viewpoint%20Integration%E2%80%8B) · scholar.google.com
   Haoming Wang, Qiyao Xue, Weichen Liu, Boyuan Yang, Xiangyu Yin, Wei Gao
 - [SwimHR: Wearable-Free Heart Rate Monitoring for Swimmers via Water-Mediated ECG Sensing](https://scholar.google.com/scholar?q=SwimHR%3A%20Wearable-Free%20Heart%20Rate%20Monitoring%20for%20Swimmers%20via%20Water-Mediated%20ECG%20Sensing) · scholar.google.com
   Jiting Liu, Yue Gong, Zeyu Luo, Billy Chun Lung So, Qijia Shao
-- [TACToC: Enabling Task-Adaptive Communication System with a Task-Describable Encoder](https://scholar.google.com/scholar?q=TACToC%3A%20Enabling%20Task-Adaptive%20Communication%20System%20with%20a%20Task-Describable%20Encoder) · scholar.google.com
+- [TACToC: Enabling Task-Adaptive Communication System with a Task-Describable Encoder](https://doi.org/10.1145/3795866.3796689) · doi.org
   Huijeong Choe, Minjae Lee, Wooseung Nam, Taehun Kim, Kyunghan Lee
 - [TAP3D: Thermal-Assisted 3D Human Point Clouds](https://scholar.google.com/scholar?q=TAP3D%3A%20Thermal-Assisted%203D%20Human%20Point%20Clouds) · scholar.google.com
   Xie Zhang, Chengxiao Li, Liu Xuan, Chenshu Wu
@@ -154,9 +154,9 @@
   Meng Xue, Yizhen Zhang, HY Wong, Yanni Yang, GHF Chan, YF Cheung, Nancy Y lp, Qian Zhang
 - [UltraLEGO: A Modular Ultra-Wideband Phased Array Platform for Wireless Sensing and Localization](https://scholar.google.com/scholar?q=UltraLEGO%3A%20A%20Modular%20Ultra-Wideband%20Phased%20Array%20Platform%20for%20Wireless%20Sensing%20and%20Localization) · scholar.google.com
   Fangwei Zhang, Yimeng Liu, Franklin Wu, Yi Ding, Zhichao Cao, Ruofeng Liu
-- [Unlocking Practical Cardiac Monitoring Capabilities on True Wireless Stereo Earbuds](https://scholar.google.com/scholar?q=Unlocking%20Practical%20Cardiac%20Monitoring%20Capabilities%20on%20True%20Wireless%20Stereo%20Earbuds) · scholar.google.com
+- [Unlocking Practical Cardiac Monitoring Capabilities on True Wireless Stereo Earbuds](https://doi.org/10.1145/3795866.3796678) · doi.org
   Yongjian Fu, Ke Sun, Xinyu Zhang, Ruyao Wang, Xinyi Li, Hao Pan, Yaoxue Zhang, Ju Ren
-- [V-Droid: Advancing Mobile GUI Agent Through Generative Verifiers](https://scholar.google.com/scholar?q=V-Droid%3A%20Advancing%20Mobile%20GUI%20Agent%20Through%20Generative%20Verifiers) · scholar.google.com
+- [V-Droid: Advancing Mobile GUI Agent Through Generative Verifiers](https://arxiv.org/abs/2503.15937) · arxiv.org · [PDF](https://arxiv.org/pdf/2503.15937)
   Gaole Dai, Shiqi Jiang, Ting Cao, Yuanchun Li, Yuqing Yang, Rui Tan, Mo Li, Lili Qiu
 - [VasTrack: Anchoring Nocturnal Drift for Physics-Informed Blood Pressure Monitoring](https://scholar.google.com/scholar?q=VasTrack%3A%20Anchoring%20Nocturnal%20Drift%20for%20Physics-Informed%20Blood%20Pressure%20Monitoring) · scholar.google.com
   Zixin Zheng, He Hao, Chuanjie Yue, Haozhen Lin, Huadong Ma, Xiaotong Hou, Zhongtao Du, Hao Cui, Anfu Zhou
@@ -168,7 +168,7 @@
   Kun Woo Cho, Prasanthi Maddala, Ivan Seskar, Kyle Jamieson
 - [When Butterfly Meets Photoacoustic Effect](https://scholar.google.com/scholar?q=When%20Butterfly%20Meets%20Photoacoustic%20Effect) · scholar.google.com
   Lupeng Zhang, Minhao Cui, Qing Wang, Jie Xiong
-- [When Mobile ToF Meets Micro-Vibration: Multi-Point kHz-Frequency Sensing using Laser Speckle](https://scholar.google.com/scholar?q=When%20Mobile%20ToF%20Meets%20Micro-Vibration%3A%20Multi-Point%20kHz-Frequency%20Sensing%20using%20Laser%20Speckle) · scholar.google.com
+- [When Mobile ToF Meets Micro-Vibration: Multi-Point kHz-Frequency Sensing using Laser Speckle](https://doi.org/10.1145/3795866.3796680) · doi.org
   Shangcheng Jin, Zhiyuan Xie, Guoliang Xing, Zhenyu Yan
 - [WiCompass: Oracle-driven Data Scaling for mmWave Human Pose Estimation](https://arxiv.org/abs/2602.18726) · arxiv.org · [PDF](https://arxiv.org/pdf/2602.18726)
   Bo Liang, Chen Gong, Haobo Wang, Qirui Liu, Rungui Zhou, Fengzhi Shao, Yubo Wang, Wei Gao, Kaichen Zhou, Guolong Cui, Chenren Xu

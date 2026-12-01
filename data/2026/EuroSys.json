@@ -7,7 +7,7 @@
     ],
     "paper_count": 138,
     "note": null,
-    "updated": "2026-11-01"
+    "updated": "2026-12-01"
   },
   "papers": [
     {
@@ -685,7 +685,7 @@
           "name": "Jiangfei Duan",
           "display_name": "Jiangfei Duan",
           "pid": "348/8881",
-          "orcid": null
+          "orcid": "0000-0002-6327-2033"
         },
         {
           "name": "Qianchao Zhu",
@@ -3678,9 +3678,9 @@
           "orcid": "0000-0002-9371-8358"
         },
         {
-          "name": "Zhihao Jia",
+          "name": "Zhihao Jia 0001",
           "display_name": "Zhihao Jia",
-          "pid": "129/3026",
+          "pid": "129/3026-1",
           "orcid": "0000-0002-1270-5185"
         }
       ],
@@ -4211,7 +4211,7 @@
       "url_source": null,
       "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3767295.3803600",
       "pdf_source": "publisher-doi",
-      "arxiv_id": null,
+      "arxiv_id": "2610.05999",
       "pages": "1023-1040",
       "source": "dblp",
       "dblp_paper_key": "conf/eurosys/LiuWWWW26"
@@ -8190,9 +8190,9 @@
           "orcid": "0000-0003-3319-254X"
         },
         {
-          "name": "Juntao Chen",
+          "name": "Juntao Chen 0005",
           "display_name": "Juntao Chen",
-          "pid": "11/8390",
+          "pid": "11/8390-5",
           "orcid": "0009-0009-3192-2263"
         },
         {

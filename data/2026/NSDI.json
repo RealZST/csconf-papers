@@ -7,7 +7,7 @@
     ],
     "paper_count": 150,
     "note": null,
-    "updated": "2026-11-01"
+    "updated": "2026-12-01"
   },
   "papers": [
     {
@@ -1954,9 +1954,9 @@
           "orcid": null
         },
         {
-          "name": "Haoyu Chen",
+          "name": "Haoyu Chen 0020",
           "display_name": "Haoyu Chen",
-          "pid": "146/8170",
+          "pid": "146/8170-20",
           "orcid": null
         },
         {
@@ -1984,9 +1984,9 @@
           "orcid": null
         },
         {
-          "name": "Pengcheng Zhang",
+          "name": "Pengcheng Zhang 0008",
           "display_name": "Pengcheng Zhang",
-          "pid": "84/6775",
+          "pid": "84/6775-8",
           "orcid": null
         },
         {
@@ -2788,9 +2788,9 @@
       "title": "Fractal: Fault-Tolerant Shell-Script Distribution",
       "authors": [
         {
-          "name": "Zhicheng Huang",
+          "name": "Zhicheng Huang 0003",
           "display_name": "Zhicheng Huang",
-          "pid": "47/10189",
+          "pid": "47/10189-3",
           "orcid": null
         },
         {
@@ -5702,9 +5702,9 @@
           "orcid": null
         },
         {
-          "name": "Zhihao Jia",
+          "name": "Zhihao Jia 0001",
           "display_name": "Zhihao Jia",
-          "pid": "129/3026",
+          "pid": "129/3026-1",
           "orcid": null
         }
       ],
@@ -5896,9 +5896,9 @@
           "orcid": null
         },
         {
-          "name": "Yongji Wu",
+          "name": "Yongji Wu 0001",
           "display_name": "Yongji Wu",
-          "pid": "179/3242",
+          "pid": "179/3242-1",
           "orcid": null
         },
         {
@@ -6176,9 +6176,9 @@
           "orcid": null
         },
         {
-          "name": "Yongji Wu",
+          "name": "Yongji Wu 0001",
           "display_name": "Yongji Wu",
-          "pid": "179/3242",
+          "pid": "179/3242-1",
           "orcid": null
         },
         {
@@ -7962,9 +7962,9 @@
       "title": "RLBoost: Harvesting Preemptible Cloud Resources for Cost-Efficient Reinforcement Learning on LLMs",
       "authors": [
         {
-          "name": "Yongji Wu",
+          "name": "Yongji Wu 0001",
           "display_name": "Yongji Wu",
-          "pid": "179/3242",
+          "pid": "179/3242-1",
           "orcid": null
         },
         {
@@ -9346,9 +9346,9 @@
           "orcid": null
         },
         {
-          "name": "Yuxuan Chen",
+          "name": "Yuxuan Chen 0004",
           "display_name": "Yuxuan Chen",
-          "pid": "145/7790",
+          "pid": "145/7790-4",
           "orcid": null
         },
         {
@@ -9454,9 +9454,9 @@
       "title": "PlanB: Efficient Software IPv6 Lookup with Linearized B+-Tree",
       "authors": [
         {
-          "name": "Zhihao Zhang",
+          "name": "Zhihao Zhang 0006",
           "display_name": "Zhihao Zhang",
-          "pid": "91/5464",
+          "pid": "91/5464-6",
           "orcid": null
         },
         {

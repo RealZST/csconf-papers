@@ -8,7 +8,7 @@
     ],
     "paper_count": 251,
     "note": null,
-    "updated": "2026-11-01"
+    "updated": "2026-12-01"
   },
   "papers": [
     {
@@ -3183,9 +3183,9 @@
           "orcid": "0009-0007-6724-9870"
         },
         {
-          "name": "Yueting Chen",
+          "name": "Yueting Chen 0002",
           "display_name": "Yueting Chen",
-          "pid": "88/2400",
+          "pid": "88/2400-2",
           "orcid": "0009-0003-6481-4011"
         },
         {
@@ -5125,9 +5125,9 @@
           "orcid": "0000-0001-9646-291X"
         },
         {
-          "name": "Shixuan Sun",
+          "name": "Shixuan Sun 0001",
           "display_name": "Shixuan Sun",
-          "pid": "131/9481",
+          "pid": "131/9481-1",
           "orcid": "0000-0003-4060-9438"
         },
         {
@@ -5777,9 +5777,9 @@
       "title": "Pandora: An Efficient and Rapid Solution for Persistence-Based Tasks in High-Speed Data Streams",
       "authors": [
         {
-          "name": "Weihe Li",
+          "name": "Weihe Li 0001",
           "display_name": "Weihe Li",
-          "pid": "229/8830",
+          "pid": "229/8830-1",
           "orcid": "0000-0002-8516-0104"
         }
       ],
@@ -6013,9 +6013,9 @@
           "orcid": "0009-0003-0922-1942"
         },
         {
-          "name": "Yujie Wang",
+          "name": "Yujie Wang 0008",
           "display_name": "Yujie Wang",
-          "pid": "00/8454",
+          "pid": "00/8454-8",
           "orcid": "0009-0000-8375-493X"
         },
         {
@@ -8497,9 +8497,9 @@
           "orcid": "0009-0002-0603-3295"
         },
         {
-          "name": "Shixuan Sun",
+          "name": "Shixuan Sun 0001",
           "display_name": "Shixuan Sun",
-          "pid": "131/9481",
+          "pid": "131/9481-1",
           "orcid": "0000-0003-4060-9438"
         },
         {
@@ -10469,9 +10469,9 @@
           "orcid": "0009-0001-8015-8486"
         },
         {
-          "name": "Yao Tian",
+          "name": "Yao Tian 0003",
           "display_name": "Yao Tian",
-          "pid": "60/8403",
+          "pid": "60/8403-3",
           "orcid": "0000-0001-6876-5059"
         },
         {

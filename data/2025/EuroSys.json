@@ -7,7 +7,7 @@
     ],
     "paper_count": 85,
     "note": null,
-    "updated": "2026-11-01"
+    "updated": "2026-12-01"
   },
   "papers": [
     {
@@ -32,9 +32,9 @@
           "orcid": "0009-0003-5663-0052"
         },
         {
-          "name": "Renyu Yang",
+          "name": "Renyu Yang 0001",
           "display_name": "Renyu Yang",
-          "pid": "142/7754",
+          "pid": "142/7754-1",
           "orcid": "0000-0001-6334-4925"
         },
         {
@@ -542,9 +542,9 @@
           "orcid": "0000-0003-0536-3196"
         },
         {
-          "name": "Xi Sun",
+          "name": "Xi Sun 0003",
           "display_name": "Xi Sun",
-          "pid": "72/6488",
+          "pid": "72/6488-3",
           "orcid": "0009-0005-3371-8734"
         },
         {
@@ -912,9 +912,9 @@
           "orcid": "0000-0003-4243-2111"
         },
         {
-          "name": "Eojin Lee",
+          "name": "Eojin Lee 0001",
           "display_name": "Eojin Lee",
-          "pid": "199/7202",
+          "pid": "199/7202-1",
           "orcid": "0000-0003-2739-2924"
         },
         {
@@ -1356,9 +1356,9 @@
           "orcid": "0000-0002-5016-8472"
         },
         {
-          "name": "Hao Nie",
+          "name": "Hao Nie 0002",
           "display_name": "Hao Nie",
-          "pid": "51/7293",
+          "pid": "51/7293-2",
           "orcid": "0000-0002-3031-5930"
         },
         {
@@ -3440,9 +3440,9 @@
           "orcid": null
         },
         {
-          "name": "Junfeng Yang",
+          "name": "Junfeng Yang 0002",
           "display_name": "Junfeng Yang",
-          "pid": "71/3724",
+          "pid": "71/3724-2",
           "orcid": "0009-0000-2277-6545"
         }
       ],

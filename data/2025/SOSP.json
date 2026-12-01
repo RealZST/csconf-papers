@@ -7,7 +7,7 @@
     ],
     "paper_count": 66,
     "note": null,
-    "updated": "2026-11-01"
+    "updated": "2026-12-01"
   },
   "papers": [
     {
@@ -2838,15 +2838,15 @@
           "orcid": "0009-0005-7057-2455"
         },
         {
-          "name": "Jing Zhao",
+          "name": "Jing Zhao 0078",
           "display_name": "Jing Zhao",
-          "pid": "69/5882",
+          "pid": "69/5882-78",
           "orcid": "0009-0009-0479-7452"
         },
         {
-          "name": "Yu-Kai Wang",
+          "name": "Yu-Kai Wang 0001",
           "display_name": "Yu-Kai Wang",
-          "pid": "51/10068",
+          "pid": "51/10068-1",
           "orcid": "0009-0009-5054-8510"
         },
         {
@@ -4589,7 +4589,7 @@
       "url_source": null,
       "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731569.3764820",
       "pdf_source": "publisher-doi",
-      "arxiv_id": null,
+      "arxiv_id": "2502.02750",
       "pages": "462-478",
       "source": "dblp",
       "dblp_paper_key": "conf/sosp/ZussmanZCCFPC25"

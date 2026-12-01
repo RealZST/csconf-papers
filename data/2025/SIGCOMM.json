@@ -7,7 +7,7 @@
     ],
     "paper_count": 88,
     "note": null,
-    "updated": "2026-11-01"
+    "updated": "2026-12-01"
   },
   "papers": [
     {
@@ -624,9 +624,9 @@
           "orcid": "0009-0000-6605-4077"
         },
         {
-          "name": "Zhiyuan Xu",
+          "name": "Zhiyuan Xu 0008",
           "display_name": "Zhiyuan Xu",
-          "pid": "42/2832",
+          "pid": "42/2832-8",
           "orcid": "0009-0007-5984-4848"
         },
         {
@@ -885,7 +885,7 @@
           "name": "Jilong Wang 0001",
           "display_name": "Jilong Wang",
           "pid": "18/6008-1",
-          "orcid": null
+          "orcid": "0000-0002-4493-5145"
         },
         {
           "name": "Zhiliang Wang",
@@ -986,9 +986,9 @@
           "orcid": null
         },
         {
-          "name": "Junfeng Yang",
+          "name": "Junfeng Yang 0010",
           "display_name": "Junfeng Yang",
-          "pid": "71/3724",
+          "pid": "71/3724-10",
           "orcid": null
         },
         {
@@ -1232,9 +1232,9 @@
           "orcid": null
         },
         {
-          "name": "Jianping Wu",
+          "name": "Jianping Wu 0001",
           "display_name": "Jianping Wu",
-          "pid": "82/4905",
+          "pid": "82/4905-1",
           "orcid": null
         },
         {
@@ -1679,7 +1679,7 @@
           "name": "Taejoong Chung",
           "display_name": "Taejoong Chung",
           "pid": "90/8396",
-          "orcid": null
+          "orcid": "0000-0002-4323-4080"
         },
         {
           "name": "Dave Levin",
@@ -2217,7 +2217,7 @@
           "name": "Jilong Wang 0001",
           "display_name": "Jilong Wang",
           "pid": "18/6008-1",
-          "orcid": null
+          "orcid": "0000-0002-4493-5145"
         },
         {
           "name": "Xia Yin 0001",
@@ -2844,9 +2844,9 @@
           "orcid": null
         },
         {
-          "name": "Jianping Wu",
+          "name": "Jianping Wu 0001",
           "display_name": "Jianping Wu",
-          "pid": "82/4905",
+          "pid": "82/4905-1",
           "orcid": null
         }
       ],
@@ -3128,9 +3128,9 @@
           "orcid": null
         },
         {
-          "name": "Jianping Wu",
+          "name": "Jianping Wu 0001",
           "display_name": "Jianping Wu",
-          "pid": "82/4905",
+          "pid": "82/4905-1",
           "orcid": null
         },
         {
@@ -3561,7 +3561,7 @@
           "name": "Yang Xu 0010",
           "display_name": "Yang Xu",
           "pid": "61/3906-10",
-          "orcid": null
+          "orcid": "0000-0002-0958-8547"
         }
       ],
       "venue": "SIGCOMM",
@@ -3992,9 +3992,9 @@
           "orcid": null
         },
         {
-          "name": "Pengcheng Zhang",
+          "name": "Pengcheng Zhang 0008",
           "display_name": "Pengcheng Zhang",
-          "pid": "84/6775",
+          "pid": "84/6775-8",
           "orcid": null
         },
         {
@@ -4411,7 +4411,7 @@
           "name": "Jilong Wang 0001",
           "display_name": "Jilong Wang",
           "pid": "18/6008-1",
-          "orcid": null
+          "orcid": "0000-0002-4493-5145"
         }
       ],
       "venue": "SIGCOMM",
@@ -4946,9 +4946,9 @@
           "orcid": "0009-0001-4933-0276"
         },
         {
-          "name": "Hao Nie",
+          "name": "Hao Nie 0002",
           "display_name": "Hao Nie",
-          "pid": "51/7293",
+          "pid": "51/7293-2",
           "orcid": "0000-0002-3031-5930"
         },
         {
@@ -5170,9 +5170,9 @@
           "orcid": null
         },
         {
-          "name": "Tao Ji",
+          "name": "Tao Ji 0002",
           "display_name": "Tao Ji",
-          "pid": "76/1774",
+          "pid": "76/1774-2",
           "orcid": null
         },
         {
@@ -5363,7 +5363,7 @@
           "name": "Yang Xu 0010",
           "display_name": "Yang Xu",
           "pid": "61/3906-10",
-          "orcid": null
+          "orcid": "0000-0002-0958-8547"
         },
         {
           "name": "Shunmin Zhu",
@@ -6746,9 +6746,9 @@
       "title": "NIER: Practical Neural-enhanced Low-bitrate Video Conferencing",
       "authors": [
         {
-          "name": "Anlan Zhang",
+          "name": "Anlan Zhang 0002",
           "display_name": "Anlan Zhang",
-          "pid": "244/1644",
+          "pid": "244/1644-2",
           "orcid": "0000-0003-2371-4631"
         },
         {

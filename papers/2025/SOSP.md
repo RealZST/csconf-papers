@@ -1,6 +1,6 @@
 # SOSP 2025
 
-66 papers · updated 2026-11-01
+66 papers · updated 2026-12-01
 
 - [Aegaeon: Effective GPU Pooling for Concurrent LLM Serving on the Market](https://doi.org/10.1145/3731569.3764815) · [PDF](https://dl.acm.org/doi/pdf/10.1145/3731569.3764815)
   Yuxing Xiang, Xue Li, Kun Qian, Yufan Yang, Diwen Zhu, Wenyuan Yu, Ennan Zhai, Xuanzhe Liu, Xin Jin, Jingren Zhou
@@ -12,7 +12,7 @@
   Xiangdong Chen, Zhaofeng Li, Jerry Zhang, Vikram Narayanan, Anton Burtsev
 - [AutoMan: Facilitating Verified Distributed Systems Development Through Automatic Code Generation and Manual Optimizations](https://doi.org/10.1145/3731569.3764822) · [PDF](https://dl.acm.org/doi/pdf/10.1145/3731569.3764822)
   Zihao Zhang, Ti Zhou, Christa Jenkins, Omar Chowdhury, Shuai Mu
-- [cache_ext: Customizing the Page Cache with eBPF](https://doi.org/10.1145/3731569.3764820) · [PDF](https://dl.acm.org/doi/pdf/10.1145/3731569.3764820)
+- [cache_ext: Customizing the Page Cache with eBPF](https://doi.org/10.1145/3731569.3764820) · [PDF](https://dl.acm.org/doi/pdf/10.1145/3731569.3764820) · [preprint](https://arxiv.org/abs/2502.02750)
   Tal Zussman, Ioannis Zarkadas, Jeremy Carin, Andrew Cheng, Hubertus Franke, Jonas Pfefferle, Asaf Cidon
 - [Characterizing Mobile SoC for Accelerating Heterogeneous LLM Inference](https://doi.org/10.1145/3731569.3764808) · [PDF](https://dl.acm.org/doi/pdf/10.1145/3731569.3764808) · [preprint](https://arxiv.org/abs/2501.14794)
   Le Chen, Dahu Feng, Erhu Feng, Yingrui Wang, Rong Zhao, Yubin Xia, Pinjie Xu, Haibo Chen

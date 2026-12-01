@@ -1,6 +1,6 @@
 # EuroSys 2026
 
-138 papers · updated 2026-11-01
+138 papers · updated 2026-12-01
 
 - [2DIO: Configurable and Cache-Accurate Trace Generation for Storage Benchmarking](https://doi.org/10.1145/3767295.3769391) · [PDF](https://dl.acm.org/doi/pdf/10.1145/3767295.3769391) · [preprint](https://arxiv.org/abs/2603.19971)
   Yirong Wang, Isaac Khor, Peter Desnoyers
@@ -170,7 +170,7 @@
   Reima Ishii, Takaaki Fukai, Takahiro Shinagawa
 - [Neuro-C: Neural Inference Shaped by Hardware Limits](https://doi.org/10.1145/3767295.3769380) · [PDF](https://dl.acm.org/doi/pdf/10.1145/3767295.3769380)
   Diletta Romano, Luca Mottola, Thiemo Voigt
-- [No More Translation at Runtime: LLM-Empowered Static Binary Translation](https://doi.org/10.1145/3767295.3803600) · [PDF](https://dl.acm.org/doi/pdf/10.1145/3767295.3803600)
+- [No More Translation at Runtime: LLM-Empowered Static Binary Translation](https://doi.org/10.1145/3767295.3803600) · [PDF](https://dl.acm.org/doi/pdf/10.1145/3767295.3803600) · [preprint](https://arxiv.org/abs/2610.05999)
   Zhibo Liu, Huaijin Wang, Wai Kin Wong, Daoyuan Wu, Shuai Wang
 - [Not A DPU in Name Only! Unleashing RDMA-capable DPUs in Multi-Tenant Serverless Clouds with NADINO](https://doi.org/10.1145/3767295.3769386) · [PDF](https://dl.acm.org/doi/pdf/10.1145/3767295.3769386)
   Shixiong Qi, Songyu Zhang, K. K. Ramakrishnan, Diman Zad Tootaghaj, Hardik Soni, Puneet Sharma

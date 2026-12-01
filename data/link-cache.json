@@ -13,8 +13,9 @@
     "url": null
   },
   "a3tp automated accurate and adaptive uav task planning for large scale power transmission networks inspection": {
-    "checked": "2026-09-01",
-    "url": null
+    "checked": "2026-12-01",
+    "source": "semanticscholar",
+    "url": "https://doi.org/10.1145/3795866.3796694"
   },
   "activesight enabling continuous wearable perception through algorithm hardware co designed multimodal semantic gating": {
     "checked": "2026-09-10",
@@ -51,8 +52,9 @@
     "url": "https://arxiv.org/abs/2603.17259"
   },
   "atm slam adaptive temporal memory visual slam in severe rainy conditions": {
-    "checked": "2026-08-13",
-    "url": null
+    "checked": "2026-12-01",
+    "source": "semanticscholar",
+    "url": "https://doi.org/10.1145/3795866.3796699"
   },
   "attacking mmwave imaging using metasurfaces based on intensity and time of flight manipulation": {
     "checked": "2026-09-10",
@@ -98,8 +100,9 @@
     "url": "https://arxiv.org/abs/2512.24682"
   },
   "cellulars go underground practical obstacles and effective mitigation": {
-    "checked": "2026-09-01",
-    "url": null
+    "checked": "2026-12-01",
+    "source": "semanticscholar",
+    "url": "https://doi.org/10.1145/3795866.3796696"
   },
   "cerium a multi gpu framework for terabyte scale encrypted inference": {
     "checked": "2026-09-10",
@@ -169,8 +172,9 @@
     "url": "https://arxiv.org/abs/2608.28854"
   },
   "detecting liquid food adulteration with mobile hyperspectral analysis based on rgb camera": {
-    "checked": "2026-08-13",
-    "url": null
+    "checked": "2026-12-01",
+    "source": "semanticscholar",
+    "url": "https://doi.org/10.1145/3795866.3796676"
   },
   "diflow a system for micro serving text to image diffusion workflows": {
     "checked": "2026-08-12",
@@ -330,8 +334,9 @@
     "url": null
   },
   "metascatter enabling high order underwater backscatter via piezoelectric metasurface": {
-    "checked": "2026-08-13",
-    "url": null
+    "checked": "2026-12-01",
+    "source": "semanticscholar",
+    "url": "https://doi.org/10.1145/3795866.3796677"
   },
   "metavenom field programmable fully passive metasurfaces": {
     "checked": "2026-09-10",
@@ -389,20 +394,23 @@
     "url": null
   },
   "orbweaver a geometric optics based ris for omnidirectional 3d beam steering": {
-    "checked": "2026-08-13",
-    "url": null
+    "checked": "2026-12-01",
+    "source": "semanticscholar",
+    "url": "https://doi.org/10.1145/3795866.3796688"
   },
   "ornet ofdma enabled mmwave radar isac networks": {
-    "checked": "2026-09-01",
-    "url": null
+    "checked": "2026-12-01",
+    "source": "semanticscholar",
+    "url": "https://doi.org/10.1145/3795866.3796687"
   },
   "oscar resilient privacy budgeting across untrusted web domains": {
     "checked": "2026-08-13",
     "url": null
   },
   "passiveofdm flexible ofdm backscatter with commercial compatibility": {
-    "checked": "2026-08-13",
-    "url": null
+    "checked": "2026-12-01",
+    "source": "semanticscholar",
+    "url": "https://doi.org/10.1145/3795866.3796692"
   },
   "pathclean breaking the multipath barrier for high fidelity mmwave human point clouds": {
     "checked": "2026-09-10",
@@ -452,8 +460,9 @@
     "url": "https://arxiv.org/abs/2604.10183"
   },
   "rf tactrix fingerprint inspired battery free wireless force sensing and localization on 2d surfaces": {
-    "checked": "2026-08-13",
-    "url": null
+    "checked": "2026-12-01",
+    "source": "semanticscholar",
+    "url": "https://doi.org/10.1145/3795866.3796698"
   },
   "rollingpol single shot polarization imaging for underwater sensing": {
     "checked": "2026-09-10",
@@ -509,8 +518,9 @@
     "url": null
   },
   "spatially selective radar backscatter communication": {
-    "checked": "2026-08-13",
-    "url": null
+    "checked": "2026-12-01",
+    "source": "semanticscholar",
+    "url": "https://doi.org/10.1145/3795866.3796675"
   },
   "spatialmind spatially aware on device embodied ai via viewpoint integration": {
     "checked": "2026-09-10",
@@ -541,8 +551,9 @@
     "url": null
   },
   "tactoc enabling task adaptive communication system with a task describable encoder": {
-    "checked": "2026-08-13",
-    "url": null
+    "checked": "2026-12-01",
+    "source": "semanticscholar",
+    "url": "https://doi.org/10.1145/3795866.3796689"
   },
   "take me home wi fi drone a drone based wireless system for wilderness search and rescue": {
     "checked": "2026-08-13",
@@ -607,12 +618,14 @@
     "url": null
   },
   "unlocking practical cardiac monitoring capabilities on true wireless stereo earbuds": {
-    "checked": "2026-08-13",
-    "url": null
+    "checked": "2026-12-01",
+    "source": "semanticscholar",
+    "url": "https://doi.org/10.1145/3795866.3796678"
   },
   "v droid advancing mobile gui agent through generative verifiers": {
-    "checked": "2026-08-13",
-    "url": null
+    "checked": "2026-12-01",
+    "source": "semanticscholar",
+    "url": "https://arxiv.org/abs/2503.15937"
   },
   "validating a production cloud object store with lightweight formal methods": {
     "checked": "2026-08-13",
@@ -660,8 +673,9 @@
     "url": null
   },
   "when mobile tof meets micro vibration multi point khz frequency sensing using laser speckle": {
-    "checked": "2026-08-13",
-    "url": null
+    "checked": "2026-12-01",
+    "source": "semanticscholar",
+    "url": "https://doi.org/10.1145/3795866.3796680"
   },
   "wicompass oracle driven data scaling for mmwave human pose estimation": {
     "checked": "2026-09-10",

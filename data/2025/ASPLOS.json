@@ -9,7 +9,7 @@
     ],
     "paper_count": 179,
     "note": null,
-    "updated": "2026-11-01"
+    "updated": "2026-12-01"
   },
   "papers": [
     {
@@ -22,9 +22,9 @@
           "orcid": "0000-0001-6669-6520"
         },
         {
-          "name": "Yifan Yang",
+          "name": "Yifan Yang 0012",
           "display_name": "Yifan Yang",
-          "pid": "83/89",
+          "pid": "83/89-12",
           "orcid": "0009-0006-5065-2973"
         },
         {
@@ -1178,9 +1178,9 @@
           "orcid": "0009-0003-2649-3368"
         },
         {
-          "name": "Junfeng Yang",
+          "name": "Junfeng Yang 0002",
           "display_name": "Junfeng Yang",
-          "pid": "71/3724",
+          "pid": "71/3724-2",
           "orcid": "0009-0000-2277-6545"
         },
         {
@@ -1432,9 +1432,9 @@
           "orcid": null
         },
         {
-          "name": "Zhihao Jia",
+          "name": "Zhihao Jia 0001",
           "display_name": "Zhihao Jia",
-          "pid": "129/3026",
+          "pid": "129/3026-1",
           "orcid": null
         }
       ],
@@ -1634,9 +1634,9 @@
       "title": "Forecasting GPU Performance for Deep Learning Training and Inference",
       "authors": [
         {
-          "name": "Seonho Lee",
+          "name": "Seonho Lee 0001",
           "display_name": "Seonho Lee",
-          "pid": "225/0239",
+          "pid": "225/0239-1",
           "orcid": "0000-0002-0035-1359"
         },
         {
@@ -2156,9 +2156,9 @@
           "orcid": "0000-0002-0412-1139"
         },
         {
-          "name": "Zhihao Jia",
+          "name": "Zhihao Jia 0001",
           "display_name": "Zhihao Jia",
-          "pid": "129/3026",
+          "pid": "129/3026-1",
           "orcid": "0000-0002-1270-5185"
         },
         {
@@ -4434,7 +4434,7 @@
         {
           "name": "Xinliang David Li",
           "display_name": "Xinliang David Li",
-          "pid": "309/9768",
+          "pid": "73/11219-1",
           "orcid": "0000-0002-4223-2796"
         },
         {
@@ -8454,9 +8454,9 @@
       "title": "FlexSP: Accelerating Large Language Model Training via Flexible Sequence Parallelism",
       "authors": [
         {
-          "name": "Yujie Wang",
+          "name": "Yujie Wang 0008",
           "display_name": "Yujie Wang",
-          "pid": "00/8454",
+          "pid": "00/8454-8",
           "orcid": "0009-0000-8375-493X"
         },
         {
@@ -8534,9 +8534,9 @@
       "title": "Spindle: Efficient Distributed Training of Multi-Task Large Models via Wavefront Scheduling",
       "authors": [
         {
-          "name": "Yujie Wang",
+          "name": "Yujie Wang 0008",
           "display_name": "Yujie Wang",
-          "pid": "00/8454",
+          "pid": "00/8454-8",
           "orcid": "0009-0000-8375-493X"
         },
         {
@@ -10252,9 +10252,9 @@
           "orcid": "0009-0009-1817-4117"
         },
         {
-          "name": "Yinshuai Li",
+          "name": "Yinshuai Li 0001",
           "display_name": "Yinshuai Li",
-          "pid": "310/5674",
+          "pid": "310/5674-1",
           "orcid": "0009-0002-1132-0838"
         },
         {

@@ -7,7 +7,7 @@
     ],
     "paper_count": 53,
     "note": null,
-    "updated": "2026-11-01"
+    "updated": "2026-12-01"
   },
   "papers": [
     {
@@ -888,9 +888,9 @@
           "orcid": null
         },
         {
-          "name": "Xuehai Zhou",
+          "name": "Xuehai Zhou 0001",
           "display_name": "Xuehai Zhou",
-          "pid": "53/2969",
+          "pid": "53/2969-1",
           "orcid": null
         },
         {
@@ -2806,9 +2806,9 @@
           "orcid": null
         },
         {
-          "name": "Zhihao Jia",
+          "name": "Zhihao Jia 0001",
           "display_name": "Zhihao Jia",
-          "pid": "129/3026",
+          "pid": "129/3026-1",
           "orcid": null
         }
       ],
