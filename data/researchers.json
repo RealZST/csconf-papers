@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-23",
+  "generated": "2026-12-07",
   "researchers": [
     {
       "slug": "ion-stoica",
@@ -9,9 +9,48 @@
       "known_for": "Spark, Ray, vLLM · co-founded Databricks and Anyscale",
       "papers": [
         {
+          "arxiv_id": "2612.05657",
+          "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+          "abstract": "Every coding agent runs a model inside a $\\mathit{harness}$, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate, and examine where the harness adds cost and when it changes what a model can solve. We evaluate eight models in three production harnesses (Claude Code, Codex, Pi) on four benchmarks: SWE-bench Lite, Terminal-Bench 2.0 and 4.0, and Terminal-Bench Science 0.1. For a fixed model, the harness has little effect on success rate but a much larger effect on cost, which we call the harness tax. With Claude Fable 5 on Terminal-Bench 4.0, for example, Claude Code costs $2.1\\times$ as much as Pi, with no statistically detectable gap in success rate. Pi, with only four tools, is on the cost-success Pareto frontier on every benchmark. Models also perform competitively outside their provider's harness, often at a lower cost. Much of the extra cost comes from the system prompt, tool definitions, and accumulated context that the harness re-sends with every model call, including definitions of tools the model never calls. Success rates rarely differ significantly across harnesses. When they do, part of the gap comes from system-level features such as handling large image inputs. We also modify five components one at a time to isolate the effects of harness design choices. Enabling subagents in Codex, for instance, increases the cost by $3.0\\times$ on Terminal-Bench 2.0 without improving the success rate. HarnessTax is a step toward understanding how each harness component affects cost and success rate, and we hope it guides future research on what matters in a coding-agent harness.",
+          "authors": [
+            "Melissa Z. Pan",
+            "Shuo Yang",
+            "Negar Arabzadeh",
+            "Wei-Lin Chiang",
+            "Ion Stoica",
+            "Matei Zaharia"
+          ],
+          "published": "2026-12-03",
+          "primary_category": "cs.AI",
+          "position": 5,
+          "attribution": "name"
+        },
+        {
+          "arxiv_id": "2611.31118",
+          "title": "TideSand: Performance-Accurate Sandbox Multiplexing for LLM Agents",
+          "abstract": "We propose TideSand, a sandbox system that intelligently multiplexes resources for performance-sensitive LLM agents, such as auto research agents working on system measurement tasks. TideSand combines three key ideas: agent-aware scheduling, which schedules sandbox execution intelligently at the tool call level to avoid resource contention; speculative swapping, which offloads the memory of sandboxes waiting on inference and restores it before their next tool call; and selective rollback, which checkpoints selected sandboxes when contention occurs and restores them when machines are idle. We evaluate TideSand across six model-workload pairs on AlgoTune, Terminal-Bench 4.0, and Terminal-Bench Science. TideSand achieves 3.8-10x higher throughput than strict reservation while maintaining tool-call fidelity, or 7-44% higher fidelity than overcommit baselines at similar throughput. Moreover, TideSand reduces the evaluation error on Algotune by 19x through improved tool-call fidelity. We hope the work motivates future research to maintain tool call fidelity while keeping resource utilization high through statistical multiplexing.",
+          "authors": [
+            "Shulu Li",
+            "Hanchen Li",
+            "Xiaokun Chen",
+            "Qiuyang Mang",
+            "Hanfei Chen",
+            "Jacky Kwok",
+            "Hanfei Yu",
+            "Alvin Cheung",
+            "Edward A. Lee",
+            "Joseph E. Gonzalez",
+            "Ion Stoica"
+          ],
+          "published": "2026-11-23",
+          "primary_category": "cs.OS",
+          "position": 11,
+          "attribution": "name"
+        },
+        {
           "arxiv_id": "2611.24892",
           "title": "On Evaluating User Simulators for Interactive Agents",
-          "abstract": "User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. In particular, it is unclear whether existing user simulator evaluation frameworks reliably detect meaningful failures in simulated user behavior. This uncertainty makes it difficult to interpret simulator evaluation. To understand what a high benchmark score tells us about simulator quality, we (meta-)evaluate the metrics themselves. To instantiate this meta-evaluation, we deliberately perturb simulated replays to induce failures such as altered goals, omitted constraints, premature stopping, and acceptance of broken work, then test whether the metrics penalize these failures. Evaluation methods from three prior studies detect only 5-6 of the 10 perturbations; their combined scores even favor populations instructed to accept broken work over unmodified controls. Motivated by these gaps, we propose a new evaluation suite that combines utility of user simulators for evaluating agents and two measures of fidelity to real users: population-level fidelity assesses collective interaction patterns, while trace-level fidelity assesses the preservation of individual users' goals, constraints, and persona. Under the same detection criterion, our evaluation suite detects all 10 perturbations. Evaluating six user simulators on 351 real multi-turn sessions in which 348 distinct users across 23 languages and agents work together to create and refine artifacts such as full-stack web apps, games, design assets, and automated workflows, we find that population-level measures can miss when a simulated user pursues the wrong goal, ignores a constraint, or behaves out of character, highlighting the need to assess fidelity at comprehensive granularities.",
+          "abstract": "User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. In particular, it is unclear whether existing user simulator evaluation frameworks reliably detect meaningful failures in simulated user behavior. This uncertainty makes it difficult to interpret simulator evaluation. To understand what a high benchmark score tells us about simulator quality, we (meta-)evaluate the metrics themselves. To instantiate this meta-evaluation, we deliberately perturb simulated replays to induce identified failures, then test whether the metrics penalize these failures. Evaluation methods from four prior studies detect at most 6 of the 10 perturbation categories; some of their aggregated scores even favor populations instructed to accept broken work. Motivated by these gaps, we propose a new evaluation suite that combines utility of user simulators for evaluating agents and two measures of fidelity to real users: population-level fidelity assesses collective interaction patterns, while trace-level fidelity assesses the preservation of individual users' goals, constraints, and persona. Under the same detection criterion, our evaluation suite detects all 10 perturbations. We evaluated six user simulators on 351 real multi-turn sessions in which 348 distinct users across 23 languages and agents work together to create and refine artifacts such as full-stack web apps, games, design assets, and automated workflows. In this process, we find that single-level measures can miss when a simulated user pursues the wrong goal, ignores a constraint, or behaves out of character, highlighting the need to assess fidelity at comprehensive granularities. Project page: https://hengguangzhou.github.io/on-evaluating-user-simulators/",
           "authors": [
             "Hengguang Zhou",
             "I-Hung Hsu",
@@ -402,23 +441,6 @@
           "primary_category": "cs.SE",
           "position": 8,
           "attribution": "name"
-        },
-        {
-          "arxiv_id": "2609.03141",
-          "title": "What Happens When the Model Eats the Stack? Rethinking the Research Agenda for Data Agents to Withstand the Bitter Lesson",
-          "abstract": "The bitter lesson poses an existential question for the data systems community, whereby large language models (LLMs) trained end-to-end are rapidly internalizing new capabilities that previously required carefully engineered data agents. Guided by empirical insights, we argue that as models continue to improve, many proposed system layers designed to compensate for model limitations on a given task will increasingly be subsumed by the model itself. We instead identify enduring research opportunities, which lie in supporting data agents across many queries with curated contextual information about the data environment, which we call persistent semantic context. We find that these context layers demonstrate strong promise for improving data agent performance, but they also raise significant system challenges. Thus, a key requirement for future data systems will lie in natively serving persistent semantic contexts as a first-class abstraction in order to enable capable data agents working over huge, complex knowledge corpora. Towards this vision, we outline exciting new research opportunities, including designing efficient context data structures, storage methods, compression techniques, and semantic consistency protocols, to ensure integrity and correctness of the stored contextual knowledge.",
-          "authors": [
-            "Liana Patel",
-            "Siddharth Jha",
-            "Negar Arabzadeh",
-            "Carlos Guestrin",
-            "Ion Stoica",
-            "Matei Zaharia"
-          ],
-          "published": "2026-09-02",
-          "primary_category": "cs.DB",
-          "position": 5,
-          "attribution": "name"
         }
       ]
     },
@@ -429,6 +451,23 @@
       "known_for": "Created Apache Spark · Databricks CTO",
       "papers": [
         {
+          "arxiv_id": "2612.05657",
+          "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+          "abstract": "Every coding agent runs a model inside a $\\mathit{harness}$, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate, and examine where the harness adds cost and when it changes what a model can solve. We evaluate eight models in three production harnesses (Claude Code, Codex, Pi) on four benchmarks: SWE-bench Lite, Terminal-Bench 2.0 and 4.0, and Terminal-Bench Science 0.1. For a fixed model, the harness has little effect on success rate but a much larger effect on cost, which we call the harness tax. With Claude Fable 5 on Terminal-Bench 4.0, for example, Claude Code costs $2.1\\times$ as much as Pi, with no statistically detectable gap in success rate. Pi, with only four tools, is on the cost-success Pareto frontier on every benchmark. Models also perform competitively outside their provider's harness, often at a lower cost. Much of the extra cost comes from the system prompt, tool definitions, and accumulated context that the harness re-sends with every model call, including definitions of tools the model never calls. Success rates rarely differ significantly across harnesses. When they do, part of the gap comes from system-level features such as handling large image inputs. We also modify five components one at a time to isolate the effects of harness design choices. Enabling subagents in Codex, for instance, increases the cost by $3.0\\times$ on Terminal-Bench 2.0 without improving the success rate. HarnessTax is a step toward understanding how each harness component affects cost and success rate, and we hope it guides future research on what matters in a coding-agent harness.",
+          "authors": [
+            "Melissa Z. Pan",
+            "Shuo Yang",
+            "Negar Arabzadeh",
+            "Wei-Lin Chiang",
+            "Ion Stoica",
+            "Matei Zaharia"
+          ],
+          "published": "2026-12-03",
+          "primary_category": "cs.AI",
+          "position": 6,
+          "attribution": "name"
+        },
+        {
           "arxiv_id": "2610.37651",
           "title": "GEPA-Curator: Curated Learning for Self Improving Agents",
           "abstract": "Large Language Models (LLMs) are increasingly used in multi-turn agentic workloads that require sustained interaction with complex environments. Existing reflective prompt optimizers such as GEPA learn from failed rollouts, but agentic failures can also come from prompt weaknesses, harness limitations, stochastic execution, or noisy judges. We argue that such failures may not provide useful learning signal, and may even be harmful; and thus it is essential to curate which tasks are provided to the prompt optimizer for better performance. We introduce GEPA-Curator, a framework that augments the prompt optimizer to select which agent experiences should shape prompt optimization. In particular, GEPA-Curator consists of two components: task curation, which filters out tasks that are likely to provide noisy or unreliable learning signals, and prior success retrieval, which selectively retrieves past successful trajectories for a task and provides them as additional context to the prompt optimizer. We evaluate GEPA-Curator on GoBrowse, ALFWorld, AppWorld, and $τ$-bench, using both Gemini 3.1 Pro and Claude Opus 5 as optimizer models. GEPA-Curator matches or exceeds the mean performance of both baselines, with gains of up to 20.7% over GEPA and 21.2% over ACE.",
@@ -436,7 +475,7 @@
             "Zack Yu",
             "Nicholas Lee",
             "Minjae Lee",
-            "Lakshya Agarwal",
+            "Lakshya A Agrawal",
             "Luca Manolache",
             "Wonjun Kang",
             "Matei Zaharia",
@@ -575,23 +614,6 @@
           "primary_category": "cs.SE",
           "position": 7,
           "attribution": "name"
-        },
-        {
-          "arxiv_id": "2609.03141",
-          "title": "What Happens When the Model Eats the Stack? Rethinking the Research Agenda for Data Agents to Withstand the Bitter Lesson",
-          "abstract": "The bitter lesson poses an existential question for the data systems community, whereby large language models (LLMs) trained end-to-end are rapidly internalizing new capabilities that previously required carefully engineered data agents. Guided by empirical insights, we argue that as models continue to improve, many proposed system layers designed to compensate for model limitations on a given task will increasingly be subsumed by the model itself. We instead identify enduring research opportunities, which lie in supporting data agents across many queries with curated contextual information about the data environment, which we call persistent semantic context. We find that these context layers demonstrate strong promise for improving data agent performance, but they also raise significant system challenges. Thus, a key requirement for future data systems will lie in natively serving persistent semantic contexts as a first-class abstraction in order to enable capable data agents working over huge, complex knowledge corpora. Towards this vision, we outline exciting new research opportunities, including designing efficient context data structures, storage methods, compression techniques, and semantic consistency protocols, to ensure integrity and correctness of the stored contextual knowledge.",
-          "authors": [
-            "Liana Patel",
-            "Siddharth Jha",
-            "Negar Arabzadeh",
-            "Carlos Guestrin",
-            "Ion Stoica",
-            "Matei Zaharia"
-          ],
-          "published": "2026-09-02",
-          "primary_category": "cs.DB",
-          "position": 6,
-          "attribution": "name"
         }
       ]
     },
@@ -601,6 +623,53 @@
       "affiliation": "Stanford",
       "known_for": "Computer architecture and datacenter systems",
       "papers": [
+        {
+          "arxiv_id": "2612.06798",
+          "title": "Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels",
+          "abstract": "LLM-based coding agents now write GPU kernels in minutes. Agentic optimization loops and kernel benchmark leaderboards accept these kernels once they pass a handful of tests. Yet passing those tests says nothing about their memory or thread safety. We present the first large-scale empirical study of this gap, spanning eight frontier and open-weight models, two public benchmarks, a production agentic framework, and agentic optimization loops. We find that about one in seventeen test-passing kernels reads out of bounds, reads uninitialized memory, or has a data race, and nearly half of these return correct outputs even where they violate. Worse, half the violations occur at untested inputs, so a sanitizer run on the tested inputs misses them too. However, checking safety in every round of an optimization loop cuts GPT-6 Sol's unsafe final kernels from 17 to 2 of 157, at a 14% speed cost for the simplest check.",
+          "authors": [
+            "Mohamed Tarek Ibn Ziad",
+            "Bodhisatwa Chatterjee",
+            "Siva Kumar Sastry Hari",
+            "Rajan Yadav",
+            "Humphrey Shi",
+            "Christos Kozyrakis"
+          ],
+          "published": "2026-12-04",
+          "primary_category": "cs.CR",
+          "position": 6,
+          "attribution": "name"
+        },
+        {
+          "arxiv_id": "2612.06132",
+          "title": "Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs",
+          "abstract": "GPUs have emerged as the preferred platform for FHE acceleration. However, modern GPU architectures differ in memory bandwidth, arithmetic throughput, and native instruction support. Consequently, optimizations tuned for one GPU are often suboptimal, or even counterproductive, on another. This problem is compounded by aggressive kernel fusion, which produces diverse call shapes that favor different execution strategies. To address these challenges, we present Celeritas, a code-generation framework that specializes CKKS kernels to the target GPU and fused kernel shape. Guided by an architectural analysis of FHE bottlenecks, Celeritas adapts algorithms and implementations to each GPU's limiting resource, tailoring traffic- or instruction-reducing optimizations to the target GPU's hardware balance. Additionally, Celeritas leverages Tensor Cores in various formats, and implements kernel variants that specialize work mapping and tiling strategies to kernel dimensions. On the NVIDIA B300 GPU, Celeritas runs CKKS bootstrapping in 6.6 ms, 2.0x faster than Cerium, and in 3.8 ms with multi-GPU scaling. Applications run 1.8-2.2x faster: on eight B300s, ResNet-50 classifies an encrypted ImageNet image in 0.89 s, encrypted BERT-Base runs in 4.5 s, and Llama3-8B prefill runs in 22 s. Celeritas on a next-generation VR200 GPU bootstraps in 4.4 ms, and four VR200s roughly match the speed of eight B300s.",
+          "authors": [
+            "Siddharth Jayashankar",
+            "Michael B. Sullivan",
+            "Simon Langowski",
+            "Wenting Zheng",
+            "Dimitrios Skarlatos",
+            "Christos Kozyrakis"
+          ],
+          "published": "2026-12-03",
+          "primary_category": "cs.CR",
+          "position": 6,
+          "attribution": "name"
+        },
+        {
+          "arxiv_id": "2612.04294",
+          "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+          "abstract": "Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a cost: every request in a batch waits through the same decode step, so one request's draft tokens can lengthen the step for all, while only requests whose draft tokens are accepted are repaid. We call this shared cost the speculation externality: the step's latency beyond one autoregressive (AR) step, which generates one token per request. Acceptance varies across requests and over time, and requests with too few accepted draft tokens regress, running slower than under AR decoding. In one step with 112 requests, SGLang's default SD (SGL-SD) raises throughput 13% over AR decoding while 26% of requests regress. We introduce Cadence, a per-step controller that caps each request's delay, the time it loses compared with AR steps. Every step generates at least one token per request, so the most a step can add to any request's delay is its latency beyond one AR step, known before drafting. The caps therefore reduce to one allowed step latency, set by the request closest to its cap. Within this limit, an all-or-none floor makes every speculative step verify each request's first draft token whenever there is headroom for one per request. Cadence then fills the rest of each possible step within this limit with the draft tokens expected to add the most utility, using one offline acceptance curve, the same for every request, and runs the one that an operator's utility scores highest. On Qwen3-32B under high load (33.8 requests/s on average), Cadence raises throughput 1.30x over AR decoding and 1.26x over SGL-SD while cutting the regression rate, the share of requests that regress, from SGL-SD's 31.4% to 0.53%.",
+          "authors": [
+            "Swapnil Gandhi",
+            "Christos Kozyrakis"
+          ],
+          "published": "2026-12-02",
+          "primary_category": "cs.DC",
+          "position": 2,
+          "attribution": "name"
+        },
         {
           "arxiv_id": "2611.18754",
           "title": "KernelArmor: End-to-End Agentic System for Establishing Memory and Thread Safety for CUDA",
@@ -696,7 +765,7 @@
         {
           "arxiv_id": "2609.36954",
           "title": "Purlin: Separating Orchestration from the Datapath of Collectives",
-          "abstract": "Distributed inference depends on GPU collective communication that must keep pace with evolving hardware and specialized workloads. However, existing works often couple the semantics, orchestration (where and when data moves), and datapath (how data moves) of collective communication. This coupling makes it costly to adopt new hardware mechanisms and customize communication for applications. We present Purlin, a scale-up communication framework that separates these concerns. At the top of Purlin, we specify collectives as a naming of an input and output layout and a copy or reduction operation. In the middle, we introduce a shared orchestration protocol, Stage, Notify, And Consume (SNAC), which derives coordination from these specifications. Below SNAC sits a hardware-specific datapath we call Atom, which implements two key data movement primitives for collectives: copy and reduce. This separation lets us customize collectives and adopt new hardware mechanisms while reusing orchestration via SNAC. We evaluate Purlin on A100, H200, and B200 GPUs. Across seven collectives, Purlin achieves latency speedups of up to 5.14x and bandwidth improvements of up to 4.50x over baselines. Integrated into SGLang, Purlin improves offline LLM serving throughput and interactivity by 1.13x on average and up to 1.37x over baselines. For online LLM inference, Purlin improves interactivity by 1.26x on average and up to 2.85x, with the largest gain occurring under overload. For diffusion image generation, Purlin reduces end-to-end latency by up to 1.13x.",
+          "abstract": "Distributed inference depends on GPU collective communication that must keep pace with evolving hardware and specialized workloads. However, existing works often couple the semantics, orchestration (where and when data moves), and datapath (how data moves) of collective communication. This coupling makes it costly to adopt new hardware mechanisms and customize communication for applications. We present Purlin, a scale-up communication framework that separates these concerns. At the top of Purlin, we specify collectives as a transformation from an input to an output layout. In the middle, we introduce a shared protocol, Stage, Notify, And Consume (SNAC), which derives orchestration from these specifications. Below SNAC sits a hardware-specific datapath we call Atom, which implements two key data movement primitives for collectives: copy and reduce. This separation lets us customize collectives and adopt new hardware mechanisms while reusing orchestration via SNAC. We evaluate Purlin on A100, H200, and B200 GPUs. Across seven collectives, Purlin achieves latency speedups of up to 5.14x and bandwidth improvements of up to 4.50x over baselines. Integrated into SGLang, Purlin improves offline LLM serving throughput and interactivity by 1.13x on average and up to 1.37x over baselines. For online LLM inference, Purlin improves interactivity by 1.26x on average and up to 2.85x, with the largest gain occurring under overload. For diffusion image generation, Purlin reduces end-to-end latency by up to 1.13x.",
           "authors": [
             "Osayamen Jonathan Aimuyo",
             "Swapnil Gandhi",
@@ -724,21 +793,6 @@
           "primary_category": "cs.DC",
           "position": 6,
           "attribution": "name"
-        },
-        {
-          "arxiv_id": "2609.04476",
-          "title": "PerfReasoning: How Well Do LLMs Reason on Hardware Performance?",
-          "abstract": "Performance modeling is central to hardware design and software optimization, yet constructing these models requires structured reasoning about computation, data reuse, storage, and movement. We introduce PerfReasoning, a benchmark that evaluates LLMs both as direct performance reasoners and as generators of analytical performance-model code. Given workload, architecture, and mapping specifications, models compare mappings and predict off-chip traffic and buffer requirements. The strongest closed-source models exceed 90% on reasoning-based Q&A, and the best open-weight model reaches 82.4%. However, model construction is substantially harder: while GPT-5.6 Sol exceeds 80% pass rate, all other model configurations average below 45% and vary markedly across runs. Task-specific RL raises a 4B model's mapping-reasoning accuracy by 15.7 points, whereas feedback-free multi-round self-revision prompting is not reliably effective. PerfReasoning exposes the gap between plausible architectural reasoning and reliable performance-model construction. We will publicly release the benchmark to support reproducible evaluation and track future progress.",
-          "authors": [
-            "Dan Zhao",
-            "Karthikeyan Sankaralingam",
-            "Christos Kozyrakis",
-            "Qijing Huang"
-          ],
-          "published": "2026-09-03",
-          "primary_category": "cs.AI",
-          "position": 3,
-          "attribution": "name"
         }
       ]
     },
@@ -755,23 +809,6 @@
       "affiliation": "Carnegie Mellon",
       "known_for": "FlexFlow, TASO, SpecInfer",
       "papers": [
-        {
-          "arxiv_id": "2611.03517",
-          "title": "Ask, Don't Equip: Question-Driven Coding Agents for Deep Kernel Optimization",
-          "abstract": "LLM agents for GPU kernel optimization sit at two ends of a structure-freedom tradeoff. Scripted agents fix what the model does at each step, via a learned policy, an optimization menu, or fixed roles, and are sample-efficient where the recipe applies and stall where it does not. Open-ended agents let a self-directed model mutate a population of kernels and pay for the freedom in trials: thousands of evaluations, repeated edits, and wrong candidates. Both respond to hard targets by equipping the agent with more: parsed profiler output, disassembly analysis, retrieval over documentation and libraries, and stores of lessons. We argue that both lack direction, a hypothesis about where the remaining gap is, and that a short question asked at the right moment supplies it without narrowing what the agent may do next. We present KernelSeek, a question-driven agent that makes an existing CUDA kernel faster with no operator-specific knowledge and no faster implementation to imitate: a general-purpose coding agent, a minimal harness that enforces a verifiable goal, and questions at decision points, first from a human, then from a bank the agent applies to itself. On the same task, evaluator, hardware, and week, a tool-rich autonomous agent built in the prevailing style plateaued at 0.50x FlashAttention-3 after 133 model-driven steps; KernelSeek reached 1.13x. It then produced dependency-free FlashAttention forward kernels for Hopper and Blackwell, single CUDA files with no CUTLASS, CuTe, cuBLAS, or cuDNN, correct on all 182 scenarios per architecture and 1.16x FlashAttention-3 and 1.46x FlashAttention-4 (geometric mean). Across 162 human messages and 11.5K agent tool calls, every large gain followed a question that moved the agent to a different layer of the system or rejected a claimed limit, never one that supplied information. We release the kernels, harness, question bank, and all traces.",
-          "authors": [
-            "Gabriele Oliaro",
-            "Jaeseong Lee",
-            "Zhaoyuan Su",
-            "Sreeram Vennam",
-            "Zhihao Jia",
-            "Samyam Rajbhandari"
-          ],
-          "published": "2026-11-02",
-          "primary_category": "cs.LG",
-          "position": 5,
-          "attribution": "coauthor"
-        },
         {
           "arxiv_id": "2610.23935",
           "title": "Factorization-Guided Training and Inference for Diffusion-Drafted Speculative Decoding",
@@ -822,6 +859,46 @@
       "affiliation": "MIT",
       "known_for": "Deep Compression, AWQ, SmoothQuant",
       "papers": [
+        {
+          "arxiv_id": "2611.34907",
+          "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
+          "abstract": "Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent systems provide such memory for offline multi-shot generation, yet they read the whole script in advance, plan each shot before generating it, and regenerate failed shots, which a live stream does not allow. We present Agentic LongLive, an asynchronous agentic memory for long video generation. A memory agent on separate GPUs reads only the prompts revealed so far, never the generated video, and keeps a text state and evolving images for every person, object, and scene. From this entity memory it composes a global image and a per-shot memory image, which an auxiliary GPU prefills into the generator's attention sink before the next shot starts, and writes entity cards for the prompts that name them, so the video never waits for memory and video errors are not written back. A small language model, trained with reinforcement learning and an image reward calibrated using downstream video outcomes, decides what to remember before the next prompt is known. On LongStory-Online, a new benchmark of 25 stories (857 shots) revealed one shot at a time, Agentic LongLive improves persistent-state accuracy of LongLive-2.0, its base generator, by 26.3 points, protagonist identity by 44.9, and revisited-place consistency by 40.4, at about 1% extra generation time on H100. The full system streams faster than real time on one 8xB200 node with the generator in BF16 (34.3 FPS), keeps image quality stable over 14-minute stories, and improves identity on two MiniMax-H3 generators, one of which, LongLive-H3, also runs in real time with it. To our knowledge, it is the first real-time video generator with text and image memory kept by an LLM agent.",
+          "authors": [
+            "Shaoteng Liu",
+            "Shuai Yang",
+            "Wei Huang",
+            "Luozhou Wang",
+            "Song Han",
+            "Yukang Chen"
+          ],
+          "published": "2026-11-25",
+          "primary_category": "cs.CV",
+          "position": 5,
+          "attribution": "school"
+        },
+        {
+          "arxiv_id": "2611.28943",
+          "title": "SANA-Robot: Efficient World Action Model with Hybrid Memory",
+          "abstract": "World action models (WAMs) leverage the world knowledge of video generation models to improve action generation by aligning visual prediction with action prediction. However, their prediction overhead prevents real-time deployment on edge devices, and they usually lack an effective long-term memory. We introduce SANA-Robot, a 4.5B WAM with minute-level memory that runs in real time on edge devices, built on the following core designs: (1) hybrid memory at constant cost: our WAM relies on linear attention to maintain a global memory with a fixed-size state, and on sliding window softmax attention layers that propagate previous information, enabling high success rates on tasks requiring whole-episode memory while keeping an efficient and constant inference speed; (2) a unified model: by dynamically applying different noise levels to action and video tokens, SANA-Robot can serve not only as a policy but also as a world simulator; (3) a full-stack infrastructure for both memory training and inference, including efficient data packing and shuffling as well as memory-phase-based asynchronous execution. SANA-Robot achieves the best performance on the memory dimension of RoboDojo among models of medium size (about 5B) and the highest success rates on LIBERO-Plus, LIBERO-Pro and LIBERO-Max. In real-world deployment, SANA-Robot takes 135 ms per action chunk on an RTX 5090 with FP8 GEMMs and 115 ms with NVFP4 GEMMs, and achieves closed-loop, real-time asynchronous robot control at 30 Hz on edge devices, demonstrating both the efficiency and the effectiveness of SANA-Robot. Project page: https://nvlabs.github.io/Sana/Robot/",
+          "authors": [
+            "Yuyang Zhao",
+            "Zekai Li",
+            "Yicheng Pan",
+            "Jiaming Tang",
+            "Zhuoyang Zhang",
+            "Jiaxu Xing",
+            "Moritz Reuss",
+            "Quanquan Peng",
+            "Junsong Chen",
+            "Enze Xie",
+            "Zhijian Liu",
+            "Song Han"
+          ],
+          "published": "2026-11-21",
+          "primary_category": "cs.RO",
+          "position": 12,
+          "attribution": "school"
+        },
         {
           "arxiv_id": "2611.26619",
           "title": "TideCache: Efficient Hybrid LLM Serving with Transparent Cache Management and Layer-Wise Streaming",
@@ -997,7 +1074,7 @@
         {
           "arxiv_id": "2610.13494",
           "title": "Humanize MLE Agents: Multi-Agent Session Alternation Beyond Single-Agent Limits",
-          "abstract": "Existing LLM-based agent approaches for long-horizon machine learning engineering (MLE) often use context engineering, implemented through custom harnesses that manage tools, skills, and accumulated experience. However, we find that as single-session execution lengthens, the agent's reasoning intensity declines alongside slowing progress, summarized as long-horizon deceleration, and the benefits of these custom harnesses vanish as the underlying model improves, summarized as harness staleness. These findings suggest that their benefits may not persist across versions, which motivates a workflow-level approach in which agents build on one another's work across sessions. We model these alternating agent sessions as a context-reset semi-Markov decision process (CR-SMDP) and establish sufficient conditions for alternation to exceed single-agent reference limits, derive an explicit experiment-budget bound, and characterize when session caps preserve this advantage. Guided by this analysis, we introduce Humanize MLE Agents (HMA), which alternates two agents on a shared workspace, limits each session to at most k experiments and resets the context between sessions, without additional task-specific harness or prior knowledge supplements. Across 75 Kaggle tasks in MLE-bench, HMA reaches a state-of-the-art any-medal rate of 78.2%, exceeding the strongest open-source baseline by 8.0 points with a quarter of its time budget. Moreover, among six configurations spanning five heterogeneous agent pairs, HMA improves any-medal rate over the constituent baselines by 6.4 points on average, demonstrating cross-pair generality. A supplementary case on kernel optimization reaches 878 cycles, within 1.6% of the community leaderboard leader, demonstrating applicability beyond MLE.",
+          "abstract": "Existing LLM-based agent approaches for long-horizon machine learning engineering (MLE) often use context engineering, implemented through custom harnesses that manage tools, skills, and accumulated experience. However, we find that as single-session execution lengthens, responses shorten and additional experiments yield diminishing returns, which we term long-horizon deceleration. Moreover, the advantages of custom harnesses vanish or reverse as the underlying model improves, reflecting harness staleness. Together, these observations motivate a workflow-level approach in which agents build on one another's work across sessions. We model these alternating agent sessions as a context-reset semi-Markov decision process (CR-SMDP) and establish sufficient conditions for alternation to exceed single-agent reference limits, derive an explicit experiment-budget bound, and characterize when session caps preserve this advantage. Guided by this analysis, we introduce Humanize MLE Agents (HMA), which alternates two agents on a shared workspace, limits each session to at most k experiments and resets the context between sessions, without additional task-specific harness or prior knowledge supplements. Across 75 Kaggle tasks in MLE-bench, HMA reaches a state-of-the-art any-medal rate of 78.2%, exceeding the strongest open-source baseline by 8.0 points with a quarter of its time budget. Across five configurations spanning four heterogeneous agent pairs, HMA improves the three-run any-medal rate by 6.9 points on average over the mean of the constituent baselines and by 3.3 points on average over the stronger constituent. Beyond MLE-bench, in a supplementary AOPT kernel-optimization problem, HMA reaches 878 simulated execution cycles, achieving a 10th-ranked score on the Paradigm community leaderboard.",
           "authors": [
             "Changye Li",
             "Zijian Zhang",
@@ -1200,7 +1277,7 @@
         {
           "arxiv_id": "2609.15810",
           "title": "VC-Attention: Value Smoothing and Softmax Casting for Low-bit Attention",
-          "abstract": "Diffusion Transformers deliver state-of-the-art video generation, but their long spatiotemporal sequences make attention the dominant deployment cost, and a deployable low-bit kernel must be accurate and fast. Accuracy is limited by outliers: a block's quantization scale is set by its largest entries, leaving typical entries confined to a narrow range of representable values. Prior work smooths queries and keys, but value outliers follow no fixed channel or spatiotemporal structure and remain the dominant source of output error. Speed is limited by softmax: low-bit Tensor Cores accelerate only the two matrix multiplications, so the high-precision exponential between them becomes the longest pipeline stage on datacenter GPUs. We propose VC-Attention, a training-free low-bit attention framework that addresses both by pairing Value smoothing with a fused probability Cast. V-Smooth reorders value tokens by lightweight online clustering, so the tokens in a hardware block quantize well together. It quantizes only the residual after subtracting the block mean, and restores that mean from the row sum the online softmax already maintains. ExpCast-FP8 maps log-domain scores directly to E4M3 probability codes with one fused multiply-add, eliminating the FP32 exponential and the format conversion. We implement VC-Attention for B200, B300, H200, RTX PRO 6000, and RTX 5090. Across Wan2.2, LongCat-Video, HunyuanVideo-1.5, and MiniMax-H3, VC-Attention improves fidelity over low-bit baselines, speeds up the attention kernel over BF16 FlashAttention-4 by 1.46-1.59x on datacenter Blackwell and Hopper and by 2.3-3.6x on workstation cards, and generates a clip 1.13-1.19x and 1.36-1.70x faster end to end.",
+          "abstract": "Diffusion Transformers generate high-quality videos, but attention over their long token sequences dominates every denoising step. Attention computes two matrix products: queries times keys give the scores, and probabilities times values give the output. Running both in 8 or 4 bits promises several times the BF16 speed, but two obstacles remain. The first is accuracy. Prior work smooths the outlier channels of queries and keys, but the values have no such channels and remain a major source of error. The second is speed. Once both products run in low bits, the exponential between them becomes the bottleneck, because it runs mainly on the scarce special function units. We propose VC-Attention, a training-free low-bit attention kernel that addresses both. V-Smooth reduces the value error. We find that value tokens form groups of similar tokens across the video, each with a large common component. V-Smooth gathers each group into the same blocks by k-means and subtracts the shared component as the block mean, so only a small residual is quantized. ExpCast removes the exponential. It approximates the FP8 or NVFP4 code of each probability from its score with one multiply-add on the abundant CUDA cores. We also normalize each row by the sum of its quantized probabilities, so each output row keeps its correct scale. On Wan2.2, LongCat-Video, HunyuanVideo-1.5, and MiniMax-H3, the 8-bit kernel matches the strongest baseline on every model and exceeds it on two. It runs attention 1.59x and 1.50x faster than BF16 FlashAttention-4 on B200 and H200, and the denoising loop 1.26x and 1.25x faster. The 4-bit kernel leads the strongest 4-bit baseline by 0.7-4.0 dB of PSNR on all four models. It runs attention 3.67x, 5.24x, and 2.07x faster on the RTX PRO 6000, RTX 5090, and B300, and the denoising loop 1.85x, 2.14x, and 1.48x faster.",
           "authors": [
             "Xingyang Li",
             "Dongyun Zou",
@@ -1231,24 +1308,6 @@
           "published": "2026-09-13",
           "primary_category": "cs.AI",
           "position": 2,
-          "attribution": "school"
-        },
-        {
-          "arxiv_id": "2608.24658",
-          "title": "Parason: Revealing Subtask and Trial Parallelism in LLM Reasoning",
-          "abstract": "Scaling test-time reasoning has substantially improved the problem-solving ability of large language models (LLMs), but standard autoregressive decoding still executes long reasoning traces sequentially, creating severe latency for difficult tasks (up to days and weeks). Parallel reasoning offers a natural remedy. However, prior systems primarily focus on Subtask Parallelism, where the model learns to decompose a high-level task into smaller chunks that can be solved independently. This approach overlooks another pervasive form of parallelism: Trial Parallelism, where multiple speculative attempts explore, verify, and aggregate competing hypotheses in parallel. In this paper, we introduce Parason, which reveals and learns both forms of parallelism in LLM reasoning. Our analysis identifies Trial Parallelism as the majority of parallelizable reasoning computation (65.5% in DeepSeek-V4's reasoning steps in HLE), and it becomes increasingly dominant on hard problems. Guided by this taxonomy, Parason converts sequential reasoning traces into structured parallel trajectories with a context-free grammar, then trains models with Parallelism-Aware Group Relative Policy Optimization (PA-GRPO), whose reward jointly balances accuracy, latency, and the two parallelism ratios. At inference time, Parason executes the learned parallel structure through tool calls, translating theoretical savings to real-world wall-clock acceleration. Experiments on mathematical reasoning benchmarks including AIME24 and AIME25 show that Parason achieves an average acceleration about 1.7$\\times$ while maintaining competitive accuracy.",
-          "authors": [
-            "Zhengyang Zhang",
-            "Zijian Zhang",
-            "Jiaxuan Gao",
-            "Shusheng Xu",
-            "Yi Wu",
-            "Song Han",
-            "Ligeng Zhu"
-          ],
-          "published": "2026-08-25",
-          "primary_category": "cs.AI",
-          "position": 6,
           "attribution": "school"
         }
       ]
@@ -1398,6 +1457,43 @@
       "affiliation": "Shanghai Jiao Tong University",
       "known_for": "Operating systems (IPADS) · HarmonyOS kernel",
       "papers": [
+        {
+          "arxiv_id": "2611.37869",
+          "title": "Different Parallelism, Same Bits: Bitwise-Consistent LLM Reinforcement Learning with Unimatch",
+          "abstract": "Reinforcement learning (RL) of LLMs computes each token's probability twice, once in rollout and once in the trainer, and expects the two to be bitwise consistent. In practice they differ, and this training-inference mismatch (TIM) can make training collapse. TIM mainly comes from parallelism. An engine splits its computation across GPUs, runs the pieces in parallel, and combines their results by a reduction, mostly an addition. Floating-point addition is non-associative, so adding in different orders gives different results. Existing work takes two directions. The first forces rollout and the trainer to add in one agreed order. Each engine then gives up its own configuration (e.g., its batch size and parallel degrees), which can cost up to 91% of the training throughput. The second keeps parallelism and mitigates TIM in the algorithm, which adds up to 47% to the step time and leaves the mismatch. Both thus trade parallelism against bitwise consistency, and the two appear to conflict. Our key insight is that what really conflicts with bitwise consistency is not parallelism, but the non-associative reductions in parallelism. If these reductions are eliminated, the two can coexist. We present Unimatch, which makes these reductions associative with two techniques. Structural elimination changes how a computation is split, so that each GPU computes complete outputs and the reduction is a gather without any addition. Arithmetic elimination changes the operation of a reduction to integer addition, which is associative. With Unimatch, the two engines return bitwise-identical results under their own configurations, and Unimatch achieves the performance of the unmodified engines (0.98-1.04x their step time). In 300 RL steps on Qwen3-30B-A3B, training on the unmodified engines collapses, with and without a standard algorithmic mitigation, and training with Unimatch keeps improving.",
+          "authors": [
+            "Honglin Zhu",
+            "Tong Xin",
+            "Jingsheng Yan",
+            "Yingming Mao",
+            "Jiaping Cao",
+            "Yongguang Lin",
+            "Mingkai Dong",
+            "Wenxi Zhu",
+            "Haibo Chen"
+          ],
+          "published": "2026-11-27",
+          "primary_category": "cs.DC",
+          "position": 9,
+          "attribution": "school"
+        },
+        {
+          "arxiv_id": "2611.28516",
+          "title": "Bound to be Complete: Efficient Verification for SQL Equivalence via U-Expressions",
+          "abstract": "Automated verification of SQL query equivalence is a fundamental problem in database area. Recent works developed verifiers with guaranteed completeness, which can generate counterexamples to disprove non-equivalent queries and are useful in various scenarios. However, they have to solve complex formulas and can fail to produce counterexamples within a reasonable time budget. This paper presents a new complete verifier called SQLution, which not only greatly reduces the verification time, but also supports more SQL features. The key insight is to represent SQL semantics using U-expression, a functional algebra that can model SQL with significantly simpler formulas than prior works, thereby leading to more efficient SMT solving. To turn this insight into a practical verifier, SQLution further tackles two technical challenges associated with modeling SQL using U-expression, namely, the lack of tuple ordering and the presence of unbounded summations. In particular, to support tuple ordering, SQLution proposes order semantics encoding which combines U-expressions with first-order logic. To handle unbounded summation, SQLution introduces unbounded summation expansion to transform them into bounded summations, which can be directly encoded into FOL formulas. Evaluation shows that compared with state-of-the-art verifiers, SQLution can support all 271 non-equivalent query pairs derived from the Spider dataset and reduces verification time by up to 98.6%.",
+          "authors": [
+            "Haoran Ding",
+            "Zhaoguo Wang",
+            "Zuming Jiang",
+            "Haibo Chen",
+            "Jinyang Li",
+            "Ruzica Piskac"
+          ],
+          "published": "2026-11-21",
+          "primary_category": "cs.DB",
+          "position": 4,
+          "attribution": "coauthor"
+        },
         {
           "arxiv_id": "2610.35999",
           "title": "safeL4: Rethinking Safe-Language-Based Single Address Space Microkernels",
